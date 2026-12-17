@@ -1,0 +1,35 @@
+key,en,hi,gu,translation_status
+app_name,Next Manzil,नेक्स्ट मंज़िल,નેક્સ્ટ મંઝિલ,draft_needs_native_review
+tagline,Your next chapter starts here,आपका अगला अध्याय यहाँ से शुरू होता है,તમારું આગલું પ્રકરણ અહીંથી શરૂ થાય છે,draft_needs_native_review
+continue,Continue,आगे बढ़ें,આગળ વધો,draft_needs_native_review
+edit,Edit,बदलें,ફેરફાર કરો,draft_needs_native_review
+language_label,Language,भाषा,ભાષા,draft_needs_native_review
+tag_safe,Safe,सुरक्षित,સુરક્ષિત,draft_needs_native_review
+tag_moderate,Moderate,मध्यम,મધ્યમ,draft_needs_native_review
+tag_ambitious,Ambitious,महत्वाकांक्षी,મહત્વાકાંક્ષી,draft_needs_native_review
+filter_all,All,सभी,બધા,draft_needs_native_review
+profile_exam,Exam,परीक्षा,પરીક્ષા,draft_needs_native_review
+profile_rank,Rank,रैंक,રેન્ક,draft_needs_native_review
+profile_category,Category,श्रेणी,શ્રેણી,draft_needs_native_review
+profile_home_state,Home state,गृह राज्य,વતનનું રાજ્ય,draft_needs_native_review
+profile_gender_quota,Gender-based quota,लिंग-आधारित कोटा,લિંગ આધારિત ક્વોટા,draft_needs_native_review
+no_rank_option,I don't have a rank yet. Let me explore interests only.,मेरे पास अभी रैंक नहीं है। मुझे सिर्फ़ रुचियाँ जानने दें।,મારી પાસે હજી રેન્ક નથી. મને માત્ર રસ શોધવા દો.,draft_needs_native_review
+privacy_line,No login. Your data stays on this device.,कोई लॉगिन नहीं। आपका डेटा इसी डिवाइस पर रहता है।,લૉગિન નથી. તમારો ડેટા આ ઉપકરણ પર જ રહે છે.,draft_needs_native_review
+disclaimer,"Decision support, not a guarantee. The official JoSAA portal is the final authority.","यह निर्णय में सहायता है, गारंटी नहीं। अंतिम प्राधिकारी आधिकारिक JoSAA पोर्टल है।","આ નિર્ણય માટે મદદ છે, ખાતરી નથી. અંતિમ સત્તા સત્તાવાર JoSAA પોર્ટલ છે.",draft_needs_native_review
+results_title,Your branch matches,आपके लिए उपयुक्त ब्रांच,તમારા માટે યોગ્ય બ્રાન્ચ,draft_needs_native_review
+results_subtitle,Ranked by your interests. Feasibility is based on previous years' cutoffs.,आपकी रुचियों के अनुसार क्रमबद्ध। संभावना पिछले वर्षों के कटऑफ़ पर आधारित है।,તમારા રસ મુજબ ક્રમબદ્ધ. શક્યતા અગાઉના વર્ષોના કટઓફ પર આધારિત છે.,draft_needs_native_review
+view_trend,View cutoff trend,कटऑफ़ ट्रेंड देखें,કટઓફ ટ્રેન્ડ જુઓ,draft_needs_native_review
+compare_institutes,Compare institutes,संस्थानों की तुलना करें,સંસ્થાઓની સરખામણી કરો,draft_needs_native_review
+closing_range,"Closing rank range, last 3 years",पिछले 3 वर्षों की क्लोज़िंग रैंक सीमा,છેલ્લા 3 વર્ષની ક્લોઝિંગ રેન્ક શ્રેણી,draft_needs_native_review
+data_updated,Data last updated,डेटा अंतिम बार अपडेट हुआ,ડેટા છેલ્લે અપડેટ થયો,draft_needs_native_review
+export_pdf,Save as PDF,PDF के रूप में सहेजें,PDF તરીકે સાચવો,draft_needs_native_review
+answer_love,Love it,बहुत पसंद,ખૂબ ગમે છે,draft_needs_native_review
+answer_like,Like it,पसंद,ગમે છે,draft_needs_native_review
+answer_neutral,Neutral,सामान्य,સામાન્ય,draft_needs_native_review
+answer_dislike,Dislike,नापसंद,ગમતું નથી,draft_needs_native_review
+answer_yes,Yes,हाँ,હા,draft_needs_native_review
+answer_no,Not yet,अभी नहीं,હજી નહીં,draft_needs_native_review
+empty_filter,No branches in this group,इस समूह में कोई ब्रांच नहीं,આ જૂથમાં કોઈ બ્રાન્ચ નથી,draft_needs_native_review
+offline_notice,You are offline. Showing saved data.,आप ऑफ़लाइन हैं। सहेजा हुआ डेटा दिखाया जा रहा है।,તમે ઑફલાઇન છો. સાચવેલો ડેટા બતાવાય છે.,draft_needs_native_review
+sample_banner,SAMPLE DATA: not real cutoffs,नमूना डेटा: असली कटऑफ़ नहीं,નમૂનારૂપ ડેટા: સાચા કટઓફ નથી,draft_needs_native_review
+quiz_progress,Question {current} of {total},प्रश्न {current} / {total},પ્રશ્ન {current} / {total},draft_needs_native_review

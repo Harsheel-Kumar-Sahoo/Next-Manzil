@@ -1,0 +1,19 @@
+{
+  "_comment": { "en": "Job: temporary UI text. Stage 2 generates this from ui_strings.csv. HI and GU are drafts." },
+  "app.tagline": { "en": "Your next chapter starts here", "hi": "आपका अगला अध्याय यहीं से शुरू होता है", "gu": "તમારું આગલું પ્રકરણ અહીંથી શરૂ થાય છે" },
+  "nav.home": { "en": "Home", "hi": "होम", "gu": "હોમ" },
+  "nav.profile": { "en": "Profile", "hi": "प्रोफ़ाइल", "gu": "પ્રોફાઇલ" },
+  "nav.quiz": { "en": "Interest quiz", "hi": "रुचि प्रश्नोत्तरी", "gu": "રસ ક્વિઝ" },
+  "nav.results": { "en": "Results", "hi": "परिणाम", "gu": "પરિણામ" },
+  "nav.compare": { "en": "Compare institutes", "hi": "संस्थानों की तुलना", "gu": "સંસ્થાઓની સરખામણી" },
+  "nav.list": { "en": "My list", "hi": "मेरी सूची", "gu": "મારી યાદી" },
+  "nav.checklist": { "en": "Checklist", "hi": "चेकलिस्ट", "gu": "ચેકલિસ્ટ" },
+  "nav.privacy": { "en": "Privacy", "hi": "गोपनीयता", "gu": "ગોપનીયતા" },
+  "notfound.title": { "en": "Page not found", "hi": "पृष्ठ नहीं मिला", "gu": "પાનું મળ્યું નથી" },
+  "page.placeholder": { "en": "This page is coming in a later stage.", "hi": "यह पृष्ठ अगले चरण में आएगा।", "gu": "આ પાનું આગળના તબક્કામાં આવશે." },
+  "common.skip": { "en": "Skip to content", "hi": "मुख्य सामग्री पर जाएँ", "gu": "મુખ્ય સામગ્રી પર જાઓ" },
+  "lang.label": { "en": "Language", "hi": "भाषा", "gu": "ભાષા" },
+  "banner.sample": { "en": "SAMPLE DATA: not real cutoffs", "hi": "नमूना डेटा: ये असली कटऑफ़ नहीं हैं", "gu": "નમૂના ડેટા: આ સાચા કટઑફ નથી" },
+  "footer.disclaimer": { "en": "Decision support, not a guarantee. The official JoSAA portal is the final authority.", "hi": "यह निर्णय में सहायता है, गारंटी नहीं। आधिकारिक JoSAA पोर्टल ही अंतिम प्रमाण है।", "gu": "આ નિર્ણય માટે મદદ છે, ગેરંટી નથી. સત્તાવાર JoSAA પોર્ટલ જ અંતિમ આધાર છે." },
+  "footer.device": { "en": "No login. Your data stays on this device.", "hi": "लॉगिन नहीं। आपका डेटा इसी डिवाइस पर रहता है।", "gu": "લૉગિન નથી. તમારો ડેટા આ ડિવાઇસ પર જ રહે છે." }
+}

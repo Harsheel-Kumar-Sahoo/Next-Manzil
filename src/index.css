@@ -1,0 +1,46 @@
+/* Job: brand colour tokens (defined only here), Tailwind layers and base styles. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #1B2A49;
+  --gold: #8A6420;
+  --gold-light: #D4A94A;
+  --cream: #FAF7F0;
+  --surface: #FFFFFF;
+  --panel: #F2ECE0;
+  --panel-deep: #EDE6D6;
+  --line: #E2DAC8;
+  --ink: #1F2430;
+  --muted: #5E6270;
+  --safe: #2E7955;
+  --safe-bg: #E3F1E8;
+  --moderate: #8F6300;
+  --moderate-bg: #F7ECCB;
+  --ambitious: #B3412F;
+  --ambitious-bg: #F8E1DC;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-base text-ink;
+  }
+  h1, h2, h3 {
+    @apply font-serif font-semibold text-navy;
+  }
+  a {
+    color: var(--gold);
+  }
+  :focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+  }
+}
+
+@media print {
+  body {
+    background: var(--surface);
+    color: #000;
+  }
+}

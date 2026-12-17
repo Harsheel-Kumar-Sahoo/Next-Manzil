@@ -1,0 +1,11 @@
+branch_id,name_en,name_hi,name_gu,description_en,translation_status
+CSE,Computer Science and Engineering,कंप्यूटर साइंस और इंजीनियरिंग,કમ્પ્યુટર સાયન્સ અને એન્જિનિયરિંગ,"Software, algorithms, systems and AI",draft_needs_native_review
+MNC,Mathematics and Computing,गणित और कंप्यूटिंग,ગણિત અને કમ્પ્યુટિંગ,"Maths-heavy computing, cryptography, optimisation",draft_needs_native_review
+DSAI,Data Science and Artificial Intelligence,डेटा साइंस और आर्टिफ़िशियल इंटेलिजेंस,ડેટા સાયન્સ અને આર્ટિફિશિયલ ઇન્ટેલિજન્સ,"Statistics, machine learning and data systems",draft_needs_native_review
+ECE,Electronics and Communication Engineering,इलेक्ट्रॉनिक्स और संचार इंजीनियरिंग,ઇલેક્ટ્રોનિક્સ અને કમ્યુનિકેશન એન્જિનિયરિંગ,"Circuits, chips, signals and communication systems",draft_needs_native_review
+EE,Electrical Engineering,विद्युत इंजीनियरिंग,ઇલેક્ટ્રિકલ એન્જિનિયરિંગ,"Power, control, machines and energy systems",draft_needs_native_review
+ME,Mechanical Engineering,यांत्रिक इंजीनियरिंग,મિકેનિકલ એન્જિનિયરિંગ,"Machines, thermal systems, design and manufacturing",draft_needs_native_review
+CE,Civil Engineering,सिविल इंजीनियरिंग,સિવિલ એન્જિનિયરિંગ,"Buildings, bridges, roads and water systems",draft_needs_native_review
+CHE,Chemical Engineering,रासायनिक इंजीनियरिंग,કેમિકલ એન્જિનિયરિંગ,"Processes, materials, energy and plants",draft_needs_native_review
+EP,Engineering Physics,इंजीनियरिंग भौतिकी,એન્જિનિયરિંગ ફિઝિક્સ,"Applied physics, photonics, materials and research",draft_needs_native_review
+BT,Biotechnology,जैव प्रौद्योगिकी,બાયોટેકનોલોજી,"Biology plus engineering: genetics, bioprocesses, health tech",draft_needs_native_review

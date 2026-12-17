@@ -1,0 +1,21 @@
+question_id,section,question_en,question_hi,question_gu,answer_type,options,signal_ids,translation_status
+Q01,topics,"Thermodynamics, heat and engines","ऊष्मागतिकी, ऊष्मा और इंजन","ઉષ્માગતિશાસ્ત્ર, ઉષ્મા અને એન્જિન",rate,love|like|neutral|dislike,topic_thermo,draft_needs_native_review
+Q02,topics,Organic chemistry and reactions,कार्बनिक रसायन और अभिक्रियाएँ,કાર્બનિક રસાયણશાસ્ત્ર અને પ્રક્રિયાઓ,rate,love|like|neutral|dislike,topic_organic,draft_needs_native_review
+Q03,topics,Programming and algorithms,प्रोग्रामिंग और एल्गोरिदम,પ્રોગ્રામિંગ અને એલ્ગોરિધમ,rate,love|like|neutral|dislike,topic_programming,draft_needs_native_review
+Q04,topics,Pure mathematics and proofs,शुद्ध गणित और प्रमाण,શુદ્ધ ગણિત અને સાબિતીઓ,rate,love|like|neutral|dislike,topic_math,draft_needs_native_review
+Q05,topics,Circuits and electronics,परिपथ और इलेक्ट्रॉनिक्स,સર્કિટ અને ઇલેક્ટ્રોનિક્સ,rate,love|like|neutral|dislike,topic_electronics,draft_needs_native_review
+Q06,topics,Machines and mechanics,मशीनें और यांत्रिकी,મશીનો અને મિકેનિક્સ,rate,love|like|neutral|dislike,topic_mechanics,draft_needs_native_review
+Q07,topics,"Biology, cells and genetics","जीव विज्ञान, कोशिकाएँ और आनुवंशिकी","જીવવિજ્ઞાન, કોષો અને આનુવંશિકતા",rate,love|like|neutral|dislike,topic_biology,draft_needs_native_review
+Q08,topics,Modern physics (quantum and relativity),आधुनिक भौतिकी (क्वांटम और सापेक्षता),આધુનિક ભૌતિકશાસ્ત્ર (ક્વોન્ટમ અને સાપેક્ષતા),rate,love|like|neutral|dislike,topic_modern_physics,draft_needs_native_review
+Q09,topics,"Buildings, bridges and materials","इमारतें, पुल और सामग्री","ઇમારતો, પુલો અને સામગ્રી",rate,love|like|neutral|dislike,topic_structures,draft_needs_native_review
+Q10,topics,"Data, statistics and patterns","डेटा, सांख्यिकी और पैटर्न","ડેટા, આંકડાશાસ્ત્ર અને પેટર્ન",rate,love|like|neutral|dislike,topic_data,draft_needs_native_review
+Q11,work_style,Working in labs and doing experiments,प्रयोगशाला में प्रयोग करना,પ્રયોગશાળામાં પ્રયોગો કરવા,rate,love|like|neutral|dislike,ws_labs,draft_needs_native_review
+Q12,work_style,Writing code for hours,घंटों कोड लिखना,કલાકો સુધી કોડ લખવો,rate,love|like|neutral|dislike,ws_coding,draft_needs_native_review
+Q13,work_style,Building hardware and gadgets,हार्डवेयर और गैजेट बनाना,હાર્ડવેર અને ગેજેટ બનાવવા,rate,love|like|neutral|dislike,ws_hardware,draft_needs_native_review
+Q14,work_style,Fieldwork and site visits,फ़ील्डवर्क और साइट विज़िट,ફિલ્ડવર્ક અને સાઇટ મુલાકાતો,rate,love|like|neutral|dislike,ws_fieldwork,draft_needs_native_review
+Q15,work_style,Reading papers and doing research,शोध-पत्र पढ़ना और अनुसंधान करना,સંશોધન પત્રો વાંચવા અને સંશોધન કરવું,rate,love|like|neutral|dislike,ws_research,draft_needs_native_review
+Q16,experience,"Have you built a program, app or website?","क्या आपने कोई प्रोग्राम, ऐप या वेबसाइट बनाई है?","શું તમે કોઈ પ્રોગ્રામ, એપ અથવા વેબસાઇટ બનાવી છે?",yes_no,yes|no,ws_coding|topic_programming,draft_needs_native_review
+Q17,experience,"Have you built a circuit, robot or model?","क्या आपने कोई सर्किट, रोबोट या मॉडल बनाया है?","શું તમે કોઈ સર્કિટ, રોબોટ કે મોડેલ બનાવ્યું છે?",yes_no,yes|no,ws_hardware|topic_electronics,draft_needs_native_review
+Q18,experience,Have you done a science experiment on your own?,क्या आपने खुद से कोई विज्ञान प्रयोग किया है?,શું તમે જાતે કોઈ વિજ્ઞાન પ્રયોગ કર્યો છે?,yes_no,yes|no,ws_labs,draft_needs_native_review
+Q19,experience,Have you taken part in a maths or science competition?,क्या आपने किसी गणित या विज्ञान प्रतियोगिता में भाग लिया है?,શું તમે ગણિત કે વિજ્ઞાન સ્પર્ધામાં ભાગ લીધો છે?,yes_no,yes|no,topic_math|topic_modern_physics,draft_needs_native_review
+Q20,priorities,Rank what matters most to you,"आपके लिए सबसे ज़रूरी क्या है, क्रम में रखें","તમારા માટે સૌથી મહત્વનું શું છે, ક્રમમાં ગોઠવો",rank,higher_studies|placements|location|fees|campus_life|startup_culture,PRIORITIES,draft_needs_native_review

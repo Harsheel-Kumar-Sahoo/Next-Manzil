@@ -1,0 +1,7 @@
+year,note_en,applies_to,status
+2024,JoSAA ran 5 rounds,rounds,REPORTED_UNVERIFIED
+2025,"JoSAA ran 6 rounds, so the 'final round' differs from other years",rounds,REPORTED_UNVERIFIED
+2026,JoSAA ran 5 rounds,rounds,REPORTED_UNVERIFIED
+2026,"Many new programs were added in 2026, so seat and cutoff patterns may shift",programs,REPORTED_UNVERIFIED
+2025,Sample IIT/NIT row flagged: Sample NIT Telangana Mechanical shows an unusual 2025 jump (synthetic anomaly for testing the notes feature),I08-ME,SAMPLE
+2026,Sample new programs introduced in 2026 have no earlier cutoffs (synthetic),new_programs,SAMPLE

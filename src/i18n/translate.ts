@@ -1,0 +1,17 @@
+// Job: pure translation helper. Imports strings.json; exports Lang, LANGS, isLang, translate.
+import strings from './strings.json';
+
+export const LANGS = ['en', 'hi', 'gu'] as const;
+export type Lang = (typeof LANGS)[number];
+
+const dictionary: Record<string, Partial<Record<Lang, string>>> = strings;
+
+export function isLang(value: unknown): value is Lang {
+  return LANGS.includes(value as Lang);
+}
+
+// Falls back to English, then to the key, so a gap is easy to spot.
+export function translate(key: string, lang: Lang, vars: Record<string, string | number> = {}): string {
+  const text = dictionary[key]?.[lang] || dictionary[key]?.en || key;
+  return text.replace(/\{(\w+)\}/g, (match, name) => String(vars[name] ?? match));
+}

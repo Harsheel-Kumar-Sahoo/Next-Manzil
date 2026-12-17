@@ -1,0 +1,13 @@
+year,institute_id,branch_id,quota,category,gender,final_round,opening_rank,closing_rank,data_status,expected_problem
+2025,I05,CSE,OS,OPEN,GENDER_NEUTRAL,6,5000,4800,SAMPLE,opening_rank greater than closing_rank
+2025,I05,ECE,OS,OPEN,GENDER_NEUTRAL,6,4000,,SAMPLE,missing closing_rank
+2025,I99,CSE,OS,OPEN,GENDER_NEUTRAL,6,100,900,SAMPLE,unknown institute_id
+2025,I05,XYZ,OS,OPEN,GENDER_NEUTRAL,6,100,900,SAMPLE,unknown branch_id
+2025,I05,ME,OS,OPEN,GENDER_NEUTRAL,6,-5,900,SAMPLE,negative rank
+2025,I05,CE,OS,OBC,GENDER_NEUTRAL,6,100,900,SAMPLE,category not in allowed list (use OBC-NCL)
+2027,I05,EE,OS,OPEN,GENDER_NEUTRAL,5,100,900,SAMPLE,year outside expected range
+2025,I05,CHE,XX,OPEN,GENDER_NEUTRAL,6,100,900,SAMPLE,quota not in allowed list
+2025,I05,CSE,OS,OPEN,GENDER_NEUTRAL,6,1000,4800,SAMPLE,valid row
+2025,I05,CSE,OS,OPEN,GENDER_NEUTRAL,6,1000,4800,SAMPLE,duplicate of the previous row
+2025,I05,BT,OS,OPEN,GENDER_NEUTRAL,6,abc,900,SAMPLE,non-numeric opening_rank
+2025,I05,BT,OS,SC,FEMALE_ONLY,6,15,14,SAMPLE,opening_rank greater than closing_rank by 1
