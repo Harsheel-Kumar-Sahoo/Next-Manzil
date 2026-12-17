@@ -1,0 +1,2 @@
+# Job: Python packages for tests only. The build script uses the standard library.
+pytest==8.3.4

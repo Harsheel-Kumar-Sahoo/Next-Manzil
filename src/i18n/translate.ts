@@ -1,10 +1,21 @@
-// Job: pure translation helper. Imports strings.json; exports Lang, LANGS, isLang, translate.
-import strings from './strings.json';
+// Job: pure translation helper. Imports app strings and the generated CSV strings;
+// exports Lang, LANGS, isLang, translate.
+import appStrings from './strings.json';
+import csvStrings from './ui.generated.json';
 
 export const LANGS = ['en', 'hi', 'gu'] as const;
 export type Lang = (typeof LANGS)[number];
 
-const dictionary: Record<string, Partial<Record<Lang, string>>> = strings;
+const dictionary: Record<string, Partial<Record<Lang, string>>> = { ...appStrings, ...csvStrings };
+
+// App key -> key in ui_strings.csv, so the CSV wording wins.
+const ALIASES: Record<string, string> = {
+  'app.tagline': 'tagline',
+  'lang.label': 'language_label',
+  'banner.sample': 'sample_banner',
+  'footer.disclaimer': 'disclaimer',
+  'footer.device': 'privacy_line',
+};
 
 export function isLang(value: unknown): value is Lang {
   return LANGS.includes(value as Lang);
@@ -12,6 +23,7 @@ export function isLang(value: unknown): value is Lang {
 
 // Falls back to English, then to the key, so a gap is easy to spot.
 export function translate(key: string, lang: Lang, vars: Record<string, string | number> = {}): string {
-  const text = dictionary[key]?.[lang] || dictionary[key]?.en || key;
+  const entry = dictionary[ALIASES[key] ?? key];
+  const text = entry?.[lang] || entry?.en || key;
   return text.replace(/\{(\w+)\}/g, (match, name) => String(vars[name] ?? match));
 }
