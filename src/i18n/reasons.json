@@ -1,0 +1,5 @@
+{
+  "reason.two": { "en": "Raised by your answers on “{a}” and “{b}”.", "hi": "“{a}” और “{b}” पर आपके उत्तरों से यह ऊपर आई।", "gu": "“{a}” અને “{b}” પરના તમારા જવાબોથી તે ઉપર આવી." },
+  "reason.one": { "en": "Raised by your answer on “{a}”.", "hi": "“{a}” पर आपके उत्तर से यह ऊपर आई।", "gu": "“{a}” પરના તમારા જવાબથી તે ઉપર આવી." },
+  "reason.none": { "en": "No strong match from your answers yet.", "hi": "आपके उत्तरों से अभी कोई खास मेल नहीं दिखा।", "gu": "તમારા જવાબોમાંથી હજી કોઈ ખાસ મેળ દેખાતો નથી." }
+}

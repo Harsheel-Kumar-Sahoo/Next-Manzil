@@ -1,12 +1,18 @@
-// Job: pure translation helper. Imports app strings and the generated CSV strings;
-// exports Lang, LANGS, isLang, translate.
+// Job: pure translation helper. Imports the string files; exports Lang, LANGS, isLang, translate.
+import reasonStrings from './reasons.json';
+import screenStrings from './screens.json';
 import appStrings from './strings.json';
 import csvStrings from './ui.generated.json';
 
 export const LANGS = ['en', 'hi', 'gu'] as const;
 export type Lang = (typeof LANGS)[number];
 
-const dictionary: Record<string, Partial<Record<Lang, string>>> = { ...appStrings, ...csvStrings };
+const dictionary: Record<string, Partial<Record<Lang, string>>> = {
+  ...appStrings,
+  ...reasonStrings,
+  ...screenStrings,
+  ...csvStrings,
+};
 
 // App key -> key in ui_strings.csv, so the CSV wording wins.
 const ALIASES: Record<string, string> = {
