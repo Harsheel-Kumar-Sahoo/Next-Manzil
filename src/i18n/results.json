@@ -1,0 +1,15 @@
+{
+  "tag.unlikely": { "en": "Unlikely", "hi": "संभावना कम", "gu": "શક્યતા ઓછી" },
+  "results.limited": { "en": "Limited data", "hi": "सीमित डेटा", "gu": "મર્યાદિત ડેટા" },
+  "results.nocutoff": { "en": "No past cutoff for your seat type", "hi": "आपके सीट प्रकार का पिछला कटऑफ़ नहीं है", "gu": "તમારા સીટ પ્રકારનો અગાઉનો કટઑફ નથી" },
+  "results.quiz": { "en": "Take the quiz to order branches by your interests.", "hi": "ब्रांच को अपनी रुचि के अनुसार क्रम देने के लिए प्रश्नोत्तरी दें।", "gu": "બ્રાન્ચને તમારા રસ મુજબ ગોઠવવા ક્વિઝ આપો." },
+  "results.state": { "en": "Home state decides the NIT and GFTI quota (HS or OS).", "hi": "NIT और GFTI का कोटा (HS या OS) गृह राज्य से तय होता है।", "gu": "NIT અને GFTI નો ક્વોટા (HS કે OS) ગૃહ રાજ્યથી નક્કી થાય છે." },
+  "results.unlikely": { "en": "Show unlikely options", "hi": "कम संभावना वाले विकल्प दिखाएँ", "gu": "ઓછી શક્યતાવાળા વિકલ્પો બતાવો" },
+  "results.more": { "en": "Show all {count}", "hi": "सभी {count} दिखाएँ", "gu": "બધા {count} બતાવો" },
+  "results.source": { "en": "Source: project cutoff file, status {status}", "hi": "स्रोत: प्रोजेक्ट कटऑफ़ फ़ाइल, स्थिति {status}", "gu": "સ્રોત: પ્રોજેક્ટ કટઑફ ફાઇલ, સ્થિતિ {status}" },
+  "results.error": { "en": "Data could not load. Please refresh.", "hi": "डेटा लोड नहीं हुआ। पेज रीफ़्रेश करें।", "gu": "ડેટા લોડ થયો નહીં. પેજ રિફ્રેશ કરો." },
+  "trend.year": { "en": "Year", "hi": "वर्ष", "gu": "વર્ષ" },
+  "trend.opening": { "en": "Opening rank (dashed, circles)", "hi": "ओपनिंग रैंक (टूटी रेखा, गोले)", "gu": "ઓપનિંગ રેન્ક (તૂટક રેખા, વર્તુળ)" },
+  "trend.closing": { "en": "Closing rank (solid, squares)", "hi": "क्लोज़िंग रैंक (सीधी रेखा, चौकोर)", "gu": "ક્લોઝિંગ રેન્ક (સળંગ રેખા, ચોરસ)" },
+  "trend.unverified": { "en": "not yet verified", "hi": "अभी सत्यापित नहीं", "gu": "હજી ચકાસાયેલ નથી" }
+}

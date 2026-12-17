@@ -5,17 +5,21 @@ import { PAGES } from './config';
 import PlaceholderPage from './pages/PlaceholderPage';
 import ProfilePage from './pages/ProfilePage';
 import QuizPage from './pages/QuizPage';
+import ResultsPage from './pages/ResultsPage';
+
+const SCREENS: Record<string, JSX.Element> = {
+  '/profile': <ProfilePage />,
+  '/quiz': <QuizPage />,
+  '/results': <ResultsPage />,
+};
 
 export default function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
         {PAGES.map((page) => (
-          <Route key={page.path} path={page.path} element={
-            page.path === '/profile' ? <ProfilePage />
-              : page.path === '/quiz' ? <QuizPage />
-                : <PlaceholderPage titleKey={page.titleKey} />
-          } />
+          <Route key={page.path} path={page.path}
+            element={SCREENS[page.path] ?? <PlaceholderPage titleKey={page.titleKey} />} />
         ))}
         <Route path="*" element={<PlaceholderPage titleKey="notfound.title" />} />
       </Route>
