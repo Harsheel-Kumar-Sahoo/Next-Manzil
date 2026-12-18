@@ -1,6 +1,7 @@
-// Job: route table. Imports Layout and pages; exports App.
+// Job: route table plus the offline notice. Imports Layout and pages; exports App.
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
+import OfflineNotice from './components/OfflineNotice';
 import { PAGES } from './config';
 import ChecklistPage from './pages/ChecklistPage';
 import ComparePage from './pages/ComparePage';
@@ -23,14 +24,17 @@ const SCREENS: Record<string, JSX.Element> = {
 
 export default function App() {
   return (
-    <Routes>
-      <Route element={<Layout />}>
-        {PAGES.map((page) => (
-          <Route key={page.path} path={page.path}
-            element={SCREENS[page.path] ?? <PlaceholderPage titleKey={page.titleKey} />} />
-        ))}
-        <Route path="*" element={<PlaceholderPage titleKey="notfound.title" />} />
-      </Route>
-    </Routes>
+    <>
+      <OfflineNotice />
+      <Routes>
+        <Route element={<Layout />}>
+          {PAGES.map((page) => (
+            <Route key={page.path} path={page.path}
+              element={SCREENS[page.path] ?? <PlaceholderPage titleKey={page.titleKey} />} />
+          ))}
+          <Route path="*" element={<PlaceholderPage titleKey="notfound.title" />} />
+        </Route>
+      </Routes>
+    </>
   );
 }

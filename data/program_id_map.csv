@@ -1,0 +1,1044 @@
+key,program_id
+"J001||Computer Science and Engineering (4 Years, Bachelor of Technology)",J001-CSE
+"J001||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J001-ECE
+"J001||Agricultural Engineering (4 Years, Bachelor of Technology)",J001-OTHER
+"J002||Computer Science and Engineering (4 Years, Bachelor of Technology)",J002-CSE
+"J002||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J002-ECE
+"J002||Mathematics and Scientific Computing (4 Years, Bachelor of Technology)",J002-MNC
+"J002||Integrated B. Tech.(IT) and M. Tech (IT) (5 Years, Integrated B. Tech. and M. Tech.)",J002-OTHER
+"J002||Integrated B. Tech.(IT) and MBA (5 Years, Integrated B. Tech. and MBA)",J002-OTHER-2
+"J003||Computer Science and Engineering (4 Years, Bachelor of Technology)",J003-CSE
+"J003||Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",J003-CSE-2
+"J003||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J003-ECE
+"J003||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J003-ECE-2
+"J003||Mechanical Engineering (4 Years, Bachelor of Technology)",J003-ME
+"J003||Mathematics and Computing (5 Years, Integrated Master of Science)",J003-MNC
+"J004||Civil Engineering (4 Years, Bachelor of Technology)",J004-CE
+"J004||Chemical Engineering (4 Years, Bachelor of Technology)",J004-CHE
+"J004||Computer Science and Engineering (4 Years, Bachelor of Technology)",J004-CSE
+"J004||Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",J004-CSE-2
+"J004||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J004-ECE
+"J004||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J004-ECE-2
+"J004||Mechanical Engineering (4 Years, Bachelor of Technology)",J004-ME
+"J004||Mathematics and Computing (5 Years, Integrated Master of Science)",J004-MNC
+"J004||Bio Technology (4 Years, Bachelor of Technology)",J004-OTHER
+"J004||Food Engineering and Technology (4 Years, Bachelor of Technology)",J004-OTHER-2
+"J004||Physics (5 Years, Integrated Master of Science)",J004-OTHER-3
+"J004||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J004-OTHER-4
+"J004||Quantitative Economics & Data Science (5 Years, Integrated Master of Science)",J004-OTHER-5
+"J005||Civil Engineering (4 Years, Bachelor of Technology)",J005-CE
+"J005||Computer Science and Engineering (4 Years, Bachelor of Technology)",J005-CSE
+"J005||Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",J005-CSE-2
+"J005||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J005-ECE
+"J005||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J005-ECE-2
+"J005||Mechanical Engineering (4 Years, Bachelor of Technology)",J005-ME
+"J005||Mathematics and Computing (5 Years, Integrated Master of Science)",J005-MNC
+"J006||Civil Engineering (4 Years, Bachelor of Technology)",J006-CE
+"J006||Computer Science and Engineering (4 Years, Bachelor of Technology)",J006-CSE
+"J006||Electrical Engineering (4 Years, Bachelor of Technology)",J006-EE
+"J006||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J006-OTHER
+"J007||Civil Engineering (4 Years, Bachelor of Technology)",J007-CE
+"J007||Computer Science and Engineering (4 Years, Bachelor of Technology)",J007-CSE
+"J007||Electrical Engineering (4 Years, Bachelor of Technology)",J007-EE
+"J007||Printing and Packaging Technology (4 Years, Bachelor of Technology)",J007-OTHER
+"J008||Computer Science and Engineering (4 Years, Bachelor of Technology)",J008-CSE
+"J008||Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",J008-CSE-2
+"J008||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J008-ECE
+"J008||Electronics and Communication Engineering (Avionics) (4 Years, Bachelor of Technology)",J008-ECE-2
+"J008||Mathematics and Computing (4 Years, Bachelor of Technology)",J008-MNC
+"J009||Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",J009-CSE
+"J009||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J009-ECE
+"J009||Electrical Engineering (4 Years, Bachelor of Technology)",J009-EE
+"J009||Mathematics and Computing (4 Years, Bachelor of Technology)",J009-MNC
+"J010||Computer Science and Engineering (4 Years, Bachelor of Technology)",J010-CSE
+"J010||Artificial Intelligence and Machine Learning (5 Years, Bachelor and Master of Technology (Dual Degree))",J010-OTHER
+"J011||Computer Science and Engineering (4 Years, Bachelor of Technology)",J011-CSE
+"J011||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J011-ECE
+"J011||Bio Medical Engineering (4 Years, Bachelor of Technology)",J011-OTHER
+"J012||Civil Engineering (4 Years, Bachelor of Technology)",J012-CE
+"J012||Computer Science and Engineering (4 Years, Bachelor of Technology)",J012-CSE
+"J012||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J012-ECE
+"J012||Food Engineering and Technology (4 Years, Bachelor of Technology)",J012-OTHER
+"J012||Instrumentation Engineering (4 Years, Bachelor of Technology)",J012-OTHER-2
+"J013||Civil Engineering (4 Years, Bachelor of Technology)",J013-CE
+"J013||Computer Science and Engineering (4 Years, Bachelor of Technology)",J013-CSE
+"J013||Computer Science Engineering (Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",J013-OTHER
+"J013||Computer Science Engineering (Data Science) (4 Years, B. Tech / B. Tech (Hons.))",J013-OTHER-2
+"J014||Civil Engineering (4 Years, Bachelor of Technology)",J014-CE
+"J014||Chemical Engineering (4 Years, Bachelor of Technology)",J014-CHE
+"J014||Computer Science and Engineering (4 Years, Bachelor of Technology)",J014-CSE
+"J014||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J014-ECE
+"J014||Electrical Engineering (4 Years, Bachelor of Technology)",J014-EE
+"J014||Mechanical Engineering (4 Years, Bachelor of Technology)",J014-ME
+"J014||Mathematics and Computing (4 Years, Bachelor of Technology)",J014-MNC
+"J014||Artificial Intelligence (4 Years, Bachelor of Technology)",J014-OTHER
+"J014||Bio Technology (4 Years, Bachelor of Technology)",J014-OTHER-2
+"J014||Data Science and Engineering (4 Years, Bachelor of Technology)",J014-OTHER-3
+"J014||Electronics and VLSI Engineering (4 Years, Bachelor of Technology)",J014-OTHER-4
+"J014||Industrial and Production Engineering (4 Years, Bachelor of Technology)",J014-OTHER-5
+"J014||Information Technology (4 Years, Bachelor of Technology)",J014-OTHER-6
+"J014||Instrumentation and Control Engineering (4 Years, Bachelor of Technology)",J014-OTHER-7
+"J014||Textile Technology (4 Years, Bachelor of Technology)",J014-OTHER-8
+J015||,J015-OTHER
+"J016||B.Tech in Civil Engineering (Rail Engineering) (4 Years, Bachelor of Technology)",J016-CE
+"J016||B.Tech in Electrical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",J016-EE
+"J016||B.Tech in Mechanical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",J016-ME
+"J016||B.Tech in Artificial Intelligenece and Data Science (Transportation and Logistics) (4 Years, Bachelor of Technology)",J016-OTHER
+"J016||B.Tech in Aviation Engineering (4 Years, Bachelor of Technology)",J016-OTHER-2
+"J016||B.Tech in Electronics & Communication Engineering (Rail Engineering) (4 Years, Bachelor of Technology)",J016-OTHER-3
+"J016||Maritime Engineering (4 Years, Bachelor of Technology)",J016-OTHER-4
+"J017||Electrical Engineering (4 Years, Bachelor of Technology)",J017-EE
+"J017||Mechanical Engineering (4 Years, Bachelor of Technology)",J017-ME
+"J017||Civil and Environmental Engineering (4 Years, Bachelor of Technology)",J017-OTHER
+"J017||Computer Science Engineering (Artificial lntelligence and Machine Learning) (4 Years, Bachelor of Technology)",J017-OTHER-2
+"J017||Food Technology (4 Years, Bachelor of Technology)",J017-OTHER-3
+"J018||Computer Science and Engineering (4 Years, Bachelor of Technology)",J018-CSE
+"J018||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J018-ECE
+"J018||Electrical Engineering (4 Years, Bachelor of Technology)",J018-EE
+"J018||Mechanical Engineering (4 Years, Bachelor of Technology)",J018-ME
+"J018||ROBOTICS & AUTOMATION (4 Years, Bachelor of Technology)",J018-OTHER
+"J019||Computer Science and Engineering (4 Years, Bachelor of Technology)",J019-CSE
+"J019||Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",J019-CSE-2
+"J019||Computer Science and Engineering with specialization in Quantum Technologies (4 Years, Bachelor of Technology)",J019-CSE-3
+"J019||Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J019-DSAI
+"J019||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J019-ECE
+"J019||Electronics and Communication Engineering with specialization in VLSI and Embedded Systems (4 Years, Bachelor of Technology)",J019-ECE-2
+"J020||Carpet and Textile Technology (4 Years, Bachelor of Technology)",J020-OTHER
+"J021||Civil Engineering (4 Years, Bachelor of Technology)",J021-CE
+"J021||Computer Science and Engineering (4 Years, Bachelor of Technology)",J021-CSE
+"J021||Electrical Engineering (4 Years, Bachelor of Technology)",J021-EE
+"J021||Mechanical Engineering (4 Years, Bachelor of Technology)",J021-ME
+"J021||Mathematics and Computing (4 Years, Bachelor of Technology)",J021-MNC
+"J021||Aerospace Engineering (4 Years, Bachelor of Technology)",J021-OTHER
+"J021||Applied Geology (5 Years, Integrated Master of Science)",J021-OTHER-2
+"J021||Architecture (5 Years, Bachelor of Architecture)",J021-OTHER-3
+"J021||Chemistry (5 Years, Integrated Master of Science)",J021-OTHER-4
+"J021||Electronics and Telecommunication Engineering (4 Years, Bachelor of Technology)",J021-OTHER-5
+"J021||Information Technology (4 Years, Bachelor of Technology)",J021-OTHER-6
+"J021||Metallurgy and Materials Engineering (4 Years, Bachelor of Technology)",J021-OTHER-7
+"J021||Mining Engineering (4 Years, Bachelor of Technology)",J021-OTHER-8
+"J021||Physics (5 Years, Integrated Master of Science)",J021-OTHER-9
+"J022||Handloom and Textile Technology (4 Years, Bachelor of Technology)",J022-OTHER
+"J023||Handloom and Textile Technology (4 Years, Bachelor of Technology)",J023-OTHER
+"J024||Computer Science and Engineering (4 Years, Bachelor of Technology)",J024-CSE
+"J024||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J024-ECE
+"J024||Electronics and Communication Engineering (Internet of Things) (4 Years, Bachelor of Technology)",J024-ECE-2
+"J024||Computer Science Engineering (Artificial lntelligence and Machine Learning) (4 Years, Bachelor of Technology)",J024-OTHER
+"J024||Computer Science Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",J024-OTHER-2
+"J024||Computer Science Engineering (Human Computer lnteraction and Gaming Technology) (4 Years, Bachelor of Technology)",J024-OTHER-3
+"J025||Computer Science and Engineering (4 Years, Bachelor of Technology)",J025-CSE
+"J025||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J025-DSAI
+"J025||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J025-ECE
+"J025||Cyber Security (4 Years, Bachelor of Technology)",J025-OTHER
+"J025||Microelectronics and VLSI Design (4 Years, Bachelor of Technology)",J025-OTHER-2
+"J026||Computer Science and Engineering (4 Years, Bachelor of Technology)",J026-CSE
+"J026||Computer Science and Engineering (with Specialization of Data Science and Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",J026-DSAI
+"J026||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J026-ECE
+"J026||Electronics and Communication Engineering (with Specialization of Embedded Systems and Internet of Things) (4 Years, B. Tech / B. Tech (Hons.))",J026-ECE-2
+"J026||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J026-MNC
+"J027||Computer Science and Engineering (4 Years, Bachelor of Technology)",J027-CSE
+"J027||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J027-DSAI
+"J027||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J027-ECE
+"J028||Computer Science and Engineering (4 Years, Bachelor of Technology)",J028-CSE
+"J028||Artificial Intelligence and Data Engineering (4 Years, Bachelor of Technology)",J028-DSAI
+"J028||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J028-ECE
+"J029||Computer Science and Engineering (4 Years, Bachelor of Technology)",J029-CSE
+"J029||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J029-ECE
+"J029||Mathematics and Computing (4 Years, Bachelor of Technology)",J029-MNC
+"J029||Mechatronics and Automation Engineering (4 Years, Bachelor of Technology)",J029-OTHER
+"J030||Computer Science and Engineering (4 Years, Bachelor of Technology)",J030-CSE
+"J030||Computer Science and Engineering (Artificial Intelligence) (4 Years, Bachelor of Technology)",J030-CSE-2
+"J030||Computer Science and Engineering (Cyber Physical System) (4 Years, Bachelor of Technology)",J030-CSE-3
+"J030||Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",J030-CSE-4
+"J030||Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",J030-CSE-5
+"J030||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J030-ECE
+"J030||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J030-MNC
+"J030||Information Technology (4 Years, Bachelor of Technology)",J030-OTHER
+"J030||Physics and Computational Engineering (4 Years, Bachelor of Technology)",J030-OTHER-2
+"J031||Computer Science and Engineering (4 Years, Bachelor of Technology)",J031-CSE
+"J031||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J031-CSE-2
+"J031||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J031-DSAI
+"J031||Artificial Intelligence and Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",J031-DSAI-2
+"J031||Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J031-ECE
+"J031||Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",J031-ECE-2
+"J031||Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J031-ME
+"J031||Mechanical Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",J031-ME-2
+"J032||Computer Science and Engineering (4 Years, Bachelor of Technology)",J032-CSE
+"J032||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J032-ECE
+"J032||Electronics Communication and Artificial Intelligence (4 Years, Bachelor of Technology)",J032-OTHER
+"J033||Computer Science (4 Years, Bachelor of Technology)",J033-CSE
+"J033||Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J033-OTHER
+"J033||Computer Science and Business (4 Years, Bachelor of Technology)",J033-OTHER-2
+"J033||Information Technology (4 Years, Bachelor of Technology)",J033-OTHER-3
+"J034||Computer Science and Engineering (4 Years, Bachelor of Technology)",J034-CSE
+"J034||Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",J034-CSE-2
+"J034||Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",J034-CSE-3
+"J034||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J034-ECE
+"J034||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J034-MNC
+"J035||Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",J035-CSE
+"J035||Computer Science and Engineering (4 Years, Bachelor of Technology)",J035-CSE-2
+"J035||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J035-ECE
+"J035||Electronics and Communication Engineering (VLSI Design) (4 Years, Bachelor of Technology)",J035-ECE-2
+"J036||Computer Science and Engineering (4 Years, Bachelor of Technology)",J036-CSE
+"J036||Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J036-DSAI
+"J036||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J036-ECE
+"J036||Artificial Intelligence and Computing (4 Years, Bachelor of Technology)",J036-OTHER
+"J037||Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",J037-CSE
+"J037||Computer Science and Engineering (4 Years, Bachelor of Technology)",J037-CSE-2
+"J037||Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",J037-CSE-3
+"J037||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J037-ECE
+"J038||Computer Science and Engineering (4 Years, Bachelor of Technology)",J038-CSE
+"J038||Computer Science and Engineering (Artificial Intelligence) (4 Years, Bachelor of Technology)",J038-CSE-2
+"J038||Computer Science & Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",J038-OTHER
+"J038||Information Technology (4 Years, Bachelor of Technology)",J038-OTHER-2
+"J039||Computer Science and Engineering (4 Years, Bachelor of Technology)",J039-CSE
+"J039||Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",J039-CSE-2
+"J039||Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J039-DSAI
+"J039||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J039-ECE
+"J039||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J039-MNC
+"J040||Computer Science and Engineering (4 Years, Bachelor of Technology)",J040-CSE
+"J040||Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",J040-CSE-2
+"J040||Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",J040-CSE-3
+"J040||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J040-ECE
+"J041||Computer Science and Engineering (4 Years, Bachelor of Technology)",J041-CSE
+"J041||Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",J041-CSE-2
+"J041||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J041-ECE
+"J041||Mathematics and Computing (4 Years, Bachelor of Technology)",J041-MNC
+"J041||Applied and Computational Physics (4 Years, Bachelor of Technology)",J041-OTHER
+"J041||Artificial Intelligence (4 Years, Bachelor of Technology)",J041-OTHER-2
+"J041||Information Technology (4 Years, Bachelor of Technology)",J041-OTHER-3
+"J042||Computer Science and Engineering (4 Years, Bachelor of Technology)",J042-CSE
+"J043||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J043-ECE
+"J043||Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J043-ECE-2
+"J043||B. Tech. Information Technology-Business Informatics (IT- BIn) - Master of Business Administration (MBA) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J043-OTHER
+"J043||Information Technology (4 Years, Bachelor of Technology)",J043-OTHER-2
+"J043||Information Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",J043-OTHER-3
+"J043||Information Technology-Business Informatics (4 Years, Bachelor of Technology)",J043-OTHER-4
+"J044||Computer Science and Engineering (4 Years, Bachelor of Technology)",J044-CSE
+"J044||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J044-CSE-2
+"J044||Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",J044-CSE-3
+"J044||B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",J044-ECE
+"J044||B.Tech. in Electronics and Communication Engineering and M.Tech. in Microelectronics and VLSI Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",J044-ECE-2
+"J044||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J044-ECE-3
+"J044||Engineering Physics (4 Years, Bachelor of Technology)",J044-EP
+"J044||B.Tech in Mechanical Engineering and M.Tech in AI and Robotics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J044-ME
+"J044||Mechanical Engineering (4 Years, Bachelor of Technology)",J044-ME-2
+"J044||Design Engineering (4 Years, Bachelor of Technology)",J044-OTHER
+"J044||Smart Manufacturing (4 Years, Bachelor of Technology)",J044-OTHER-2
+"J045||Computer Science and Engineering (4 Years, Bachelor of Technology)",J045-CSE
+"J045||Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",J045-CSE-2
+"J045||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J045-ECE
+"J045||Artificial Intelligence (4 Years, Bachelor of Technology)",J045-OTHER
+"J046||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J046-MNC
+"J046||Aerospace Engineering (4 Years, Bachelor of Technology)",J046-OTHER
+"J046||B.Tech in Materials Science and Engineering (4 Years, Bachelor of Technology)",J046-OTHER-2
+"J046||Mechanics and Computing (4 Years, Bachelor of Technology)",J046-OTHER-3
+"J047||Biochemical Engineering (4 Years, Bachelor of Technology)",J047-BT
+"J047||Civil Engineering (4 Years, Bachelor of Technology)",J047-CE
+"J047||Chemical Engineering (4 Years, Bachelor of Technology)",J047-CHE
+"J047||Computer Science and Engineering (4 Years, Bachelor of Technology)",J047-CSE
+"J047||Electronics Engineering (4 Years, Bachelor of Technology)",J047-ECE
+"J047||Electrical Engineering (4 Years, Bachelor of Technology)",J047-EE
+"J047||Engineering Physics (4 Years, Bachelor of Technology)",J047-EP
+"J047||Mechanical Engineering (4 Years, Bachelor of Technology)",J047-ME
+"J047||Mathematics and Computing (4 Years, Bachelor of Technology)",J047-MNC
+"J047||Architecture (5 Years, Bachelor of Architecture)",J047-OTHER
+"J047||Biomedical Engineering (4 Years, Bachelor of Technology)",J047-OTHER-2
+"J047||Ceramic Engineering (4 Years, Bachelor of Technology)",J047-OTHER-3
+"J047||Industrial Chemistry (4 Years, Bachelor of Technology)",J047-OTHER-4
+"J047||Materials Science and Technology (4 Years, Bachelor of Technology)",J047-OTHER-5
+"J047||Metallurgical Engineering (4 Years, Bachelor of Technology)",J047-OTHER-6
+"J047||Mining Engineering (4 Years, Bachelor of Technology)",J047-OTHER-7
+"J047||Pharmaceutical Engineering & Technology (4 Years, Bachelor of Technology)",J047-OTHER-8
+"J048||Civil Engineering (4 Years, Bachelor of Technology)",J048-CE
+"J048||Chemical Engineering (4 Years, Bachelor of Technology)",J048-CHE
+"J048||Computer Science and Engineering (4 Years, Bachelor of Technology)",J048-CSE
+"J048||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J048-ECE
+"J048||Electrical Engineering (4 Years, Bachelor of Technology)",J048-EE
+"J048||Engineering Physics (4 Years, Bachelor of Technology)",J048-EP
+"J048||Mechanical Engineering (4 Years, Bachelor of Technology)",J048-ME
+"J048||Mathematics and Computing (4 Years, Bachelor of Technology)",J048-MNC
+"J048||B.Tech Mining Engineering and MBA in Logistic and Supply Chain Management (IIM Mumbai) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J048-OTHER
+"J048||Physical Science (5 Years, Integrated Bachelor of Science-Master of Science)",J048-OTHER-10
+"J048||Chemical Science (5 Years, Integrated Bachelor of Science-Master of Science)",J048-OTHER-2
+"J048||Environmental Engineering (4 Years, Bachelor of Technology)",J048-OTHER-3
+"J048||Geological Engineering (4 Years, Bachelor of Technology)",J048-OTHER-4
+"J048||Geophysical Technology (4 Years, Bachelor of Technology)",J048-OTHER-5
+"J048||Mineral and Metallurgical Engineering (4 Years, Bachelor of Technology)",J048-OTHER-6
+"J048||Mining Engineering (4 Years, Bachelor of Technology)",J048-OTHER-7
+"J048||Mining Machinery Engineering (4 Years, Bachelor of Technology)",J048-OTHER-8
+"J048||Petroleum Engineering (4 Years, Bachelor of Technology)",J048-OTHER-9
+"J049||Computer Science and Engineering (4 Years, Bachelor of Technology)",J049-CSE
+"J049||Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J049-DSAI
+"J049||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J049-ECE
+"J049||Electrical Engineering (4 Years, Bachelor of Technology)",J049-EE
+"J049||Mechanical Engineering (4 Years, Bachelor of Technology)",J049-ME
+"J049||Materials Science and Metallurgical Engineering (4 Years, Bachelor of Technology)",J049-OTHER
+"J049||Mechatronics Engineering (4 Years, Bachelor of Technology)",J049-OTHER-2
+"J050||Civil Engineering (4 Years, Bachelor of Technology)",J050-CE
+"J050||Computer Science and Engineering (4 Years, Bachelor of Technology)",J050-CSE
+"J050||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J050-ECE
+"J050||Electrical Engineering (4 Years, Bachelor of Technology)",J050-EE
+"J050||Engineering Physics (4 Years, Bachelor of Technology)",J050-EP
+"J050||Mechanical Engineering (4 Years, Bachelor of Technology)",J050-ME
+"J050||Mathematics and Computing (4 Years, Bachelor of Technology)",J050-MNC
+"J050||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J050-OTHER
+"J051||Civil Engineering (4 Years, Bachelor of Technology)",J051-CE
+"J051||Chemical Engineering (4 Years, Bachelor of Technology)",J051-CHE
+"J051||Computer Science and Engineering (4 Years, Bachelor of Technology)",J051-CSE
+"J051||Electrical Engineering (4 Years, Bachelor of Technology)",J051-EE
+"J051||Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J051-EE-2
+"J051||Engineering Physics (4 Years, Bachelor of Technology)",J051-EP
+"J051||Mechanical Engineering (4 Years, Bachelor of Technology)",J051-ME
+"J051||Aerospace Engineering (4 Years, Bachelor of Technology)",J051-OTHER
+"J051||Applied Geophysics (4 Years, Bachelor of Science)",J051-OTHER-2
+"J051||BS in Mathematics (4 Years, Bachelor of Science)",J051-OTHER-3
+"J051||Chemistry (4 Years, Bachelor of Science)",J051-OTHER-4
+"J051||Economics (4 Years, Bachelor of Science)",J051-OTHER-5
+"J051||Energy Engineering (4 Years, Bachelor of Technology)",J051-OTHER-6
+"J051||Environmental Science and Engineering (4 Years, Bachelor of Technology)",J051-OTHER-7
+"J051||Industrial Engineering and Operations Research (4 Years, Bachelor of Technology)",J051-OTHER-8
+"J051||Metallurgical Engineering and Materials Science (4 Years, Bachelor of Technology)",J051-OTHER-9
+"J052||Biotechnology and Biochemical Engineering (4 Years, Bachelor of Technology)",J052-BT
+"J052||Civil Engineering (4 Years, Bachelor of Technology)",J052-CE
+"J052||Chemical Engineering (4 Years, Bachelor of Technology)",J052-CHE
+"J052||Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J052-CHE-2
+"J052||Computer Science and Engineering (4 Years, Bachelor of Technology)",J052-CSE
+"J052||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J052-CSE-2
+"J052||Electrical Engineering (4 Years, Bachelor of Technology)",J052-EE
+"J052||Engineering Physics (4 Years, Bachelor of Technology)",J052-EP
+"J052||Mechanical Engineering (4 Years, Bachelor of Technology)",J052-ME
+"J052||Mathematics and Computing (4 Years, Bachelor of Technology)",J052-MNC
+"J052||Mathematics and Computing (5 Years, Bachelor and Master of Technology (Dual Degree))",J052-MNC-2
+"J052||Abu Dhabi Campus - Chemical Engineering (4 Years, Bachelor of Technology)",J052-OTHER
+"J052||Materials Engineering (4 Years, Bachelor of Technology)",J052-OTHER-10
+"J052||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J052-OTHER-11
+"J052||Textile Technology (4 Years, Bachelor of Technology)",J052-OTHER-12
+"J052||Abu Dhabi Campus - Computer Science and Engineering (4 Years, Bachelor of Technology)",J052-OTHER-2
+"J052||Abu Dhabi Campus - Electrical Engineering (4 Years, Bachelor of Technology)",J052-OTHER-3
+"J052||Abu Dhabi Campus - Energy Engineering (4 Years, Bachelor of Technology)",J052-OTHER-4
+"J052||Chemistry (4 Years, Bachelor of Science)",J052-OTHER-5
+"J052||Design (4 Years, Bachelor of Technology)",J052-OTHER-6
+"J052||Electrical Engineering (Power and Automation) (4 Years, Bachelor of Technology)",J052-OTHER-7
+"J052||Energy Engineering (4 Years, Bachelor of Technology)",J052-OTHER-8
+"J052||Engineering and Computational Mechanics (4 Years, Bachelor of Technology)",J052-OTHER-9
+"J053||Chemical and Biochemical Engineering (4 Years, Bachelor of Technology)",J053-BT
+"J053||Civil and Infrastructure Engineering (4 Years, Bachelor of Technology)",J053-CE
+"J053||Computer Science and Engineering (4 Years, Bachelor of Technology)",J053-CSE
+"J053||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J053-ECE
+"J053||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J053-ECE-2
+"J053||Engineering Physics (4 Years, Bachelor of Technology)",J053-EP
+"J053||Mechanical Engineering (4 Years, Bachelor of Technology)",J053-ME
+"J053||Mathematics and Computing (4 Years, Bachelor of Technology)",J053-MNC
+"J053||Major in Mathematics (4 Years, Bachelor of Science)",J053-OTHER
+"J053||Major in Physics (4 Years, Bachelor of Science)",J053-OTHER-2
+"J054||Civil Engineering (4 Years, Bachelor of Technology)",J054-CE
+"J054||Chemical Engineering (4 Years, Bachelor of Technology)",J054-CHE
+"J054||Computer Science and Engineering (4 Years, Bachelor of Technology)",J054-CSE
+"J054||Electrical Engineering (4 Years, Bachelor of Technology)",J054-EE
+"J054||Mechanical Engineering (4 Years, Bachelor of Technology)",J054-ME
+"J054||Artificial Intelligence (4 Years, Bachelor of Technology)",J054-OTHER
+"J054||Integrated Circuit Design & Technology (4 Years, Bachelor of Technology)",J054-OTHER-2
+"J054||Materials Engineering (4 Years, Bachelor of Technology)",J054-OTHER-3
+"J055||Computer Science and Engineering (4 Years, Bachelor of Technology)",J055-CSE
+"J055||Electrical Engineering (4 Years, Bachelor of Technology)",J055-EE
+"J055||Mechanical Engineering (4 Years, Bachelor of Technology)",J055-ME
+"J055||Mathematics and Computing (4 Years, Bachelor of Technology)",J055-MNC
+"J056||Biosciences and Bioengineering (4 Years, Bachelor of Technology)",J056-BT
+"J056||Civil Engineering (4 Years, Bachelor of Technology)",J056-CE
+"J056||Chemical Engineering (4 Years, Bachelor of Technology)",J056-CHE
+"J056||Computer Science and Engineering (4 Years, Bachelor of Technology)",J056-CSE
+"J056||Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J056-DSAI
+"J056||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J056-ECE
+"J056||Electronics and Electrical Engineering (4 Years, Bachelor of Technology)",J056-EE
+"J056||Engineering Physics (4 Years, Bachelor of Technology)",J056-EP
+"J056||Mechanical Engineering (4 Years, Bachelor of Technology)",J056-ME
+"J056||Mathematics and Computing (4 Years, Bachelor of Technology)",J056-MNC
+"J056||Chemical Science and Technology (4 Years, Bachelor of Technology)",J056-OTHER
+"J056||Energy Engineering (4 Years, Bachelor of Technology)",J056-OTHER-2
+"J057||Biotechnology and Bioinformatics (4 Years, Bachelor of Technology)",J057-BT
+"J057||Civil Engineering (4 Years, Bachelor of Technology)",J057-CE
+"J057||Chemical Engineering (4 Years, Bachelor of Technology)",J057-CHE
+"J057||Computer Science and Engineering (4 Years, Bachelor of Technology)",J057-CSE
+"J057||Electrical Engineering (4 Years, Bachelor of Technology)",J057-EE
+"J057||Engineering Physics (4 Years, Bachelor of Technology)",J057-EP
+"J057||Mechanical Engineering (4 Years, Bachelor of Technology)",J057-ME
+"J057||Mathematics and Computing (4 Years, Bachelor of Technology)",J057-MNC
+"J057||Artificial Intelligence (4 Years, Bachelor of Technology)",J057-OTHER
+"J057||Biomedical Engineering (4 Years, Bachelor of Technology)",J057-OTHER-2
+"J057||Computational Engineering (4 Years, Bachelor of Technology)",J057-OTHER-3
+"J057||Electrical Engineering (IC Design and Technology) (4 Years, Bachelor of Technology)",J057-OTHER-4
+"J057||Engineering Science (4 Years, Bachelor of Technology)",J057-OTHER-5
+"J057||Industrial Chemistry (4 Years, Bachelor of Technology)",J057-OTHER-6
+"J057||Materials Science and Metallurgical Engineering (4 Years, Bachelor of Technology)",J057-OTHER-7
+"J058||Civil Engineering (4 Years, Bachelor of Technology)",J058-CE
+"J058||Chemical Engineering (4 Years, Bachelor of Technology)",J058-CHE
+"J058||Computer Science and Engineering (4 Years, Bachelor of Technology)",J058-CSE
+"J058||Electrical Engineering (4 Years, Bachelor of Technology)",J058-EE
+"J058||Engineering Physics (4 Years, Bachelor of Technology)",J058-EP
+"J058||Mechanical Engineering (4 Years, Bachelor of Technology)",J058-ME
+"J058||Mathematics and Computing (4 Years, Bachelor of Technology)",J058-MNC
+"J058||Applied and Industrial Chemistry (4 Years, Bachelor of Science)",J058-OTHER
+"J058||Biomedical Engineering and Data Science (4 Years, Bachelor of Technology)",J058-OTHER-2
+"J058||Environmental Economics and Sustainable Engineering (4 Years, Bachelor of Technology)",J058-OTHER-3
+"J058||Metallurgical Engineering and Materials Science (4 Years, Bachelor of Technology)",J058-OTHER-4
+"J058||Space Science and Engineering (4 Years, Bachelor of Technology)",J058-OTHER-5
+"J059||Civil Engineering (4 Years, Bachelor of Technology)",J059-CE
+"J059||Chemical Engineering (4 Years, Bachelor of Technology)",J059-CHE
+"J059||Computer Science and Engineering (4 Years, Bachelor of Technology)",J059-CSE
+"J059||Electrical Engineering (4 Years, Bachelor of Technology)",J059-EE
+"J059||Engineering Physics (4 Years, Bachelor of Technology)",J059-EP
+"J059||Mechanical Engineering (4 Years, Bachelor of Technology)",J059-ME
+"J059||Mathematics and Computing (4 Years, Bachelor of Technology)",J059-MNC
+"J059||Materials and Metallurgical Engineering (4 Years, Bachelor of Technology)",J059-OTHER
+"J059||Unified Engineering (4 Years, Bachelor of Technology)",J059-OTHER-2
+"J060||Bio Engineering (4 Years, Bachelor of Technology)",J060-BT
+"J060||Civil and Infrastructure Engineering (4 Years, Bachelor of Technology)",J060-CE
+"J060||Chemical Engineering (4 Years, Bachelor of Technology)",J060-CHE
+"J060||Computer Science and Engineering (4 Years, Bachelor of Technology)",J060-CSE
+"J060||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J060-DSAI
+"J060||Electronics Engineering (4 Years, Bachelor of Technology)",J060-ECE
+"J060||Electrical Engineering (4 Years, Bachelor of Technology)",J060-EE
+"J060||Engineering Physics (4 Years, Bachelor of Science)",J060-EP
+"J060||Mechanical Engineering (4 Years, Bachelor of Technology)",J060-ME
+"J060||Mathematics and Computing (4 Years, Bachelor of Science)",J060-MNC
+"J060||Aerospace Engineering (4 Years, Bachelor of Technology)",J060-OTHER
+"J060||Engineering Chemistry (4 Years, Bachelor of Science)",J060-OTHER-2
+"J060||Materials Engineering (4 Years, Bachelor of Technology)",J060-OTHER-3
+"J061||Biological Sciences and Bioengineering (4 Years, Bachelor of Technology)",J061-BT
+"J061||Civil Engineering (4 Years, Bachelor of Technology)",J061-CE
+"J061||Chemical Engineering (4 Years, Bachelor of Technology)",J061-CHE
+"J061||Computer Science and Engineering (4 Years, Bachelor of Technology)",J061-CSE
+"J061||Electrical Engineering (4 Years, Bachelor of Technology)",J061-EE
+"J061||Mechanical Engineering (4 Years, Bachelor of Technology)",J061-ME
+"J061||Mathematics and Scientific Computing (4 Years, Bachelor of Science)",J061-MNC
+"J061||Aerospace Engineering (4 Years, Bachelor of Technology)",J061-OTHER
+"J061||Chemistry (4 Years, Bachelor of Science)",J061-OTHER-2
+"J061||Earth Sciences (4 Years, Bachelor of Science)",J061-OTHER-3
+"J061||Economics (4 Years, Bachelor of Science)",J061-OTHER-4
+"J061||Intelligent Systems (4 Years, Bachelor of Technology)",J061-OTHER-5
+"J061||Materials Science and Engineering (4 Years, Bachelor of Technology)",J061-OTHER-6
+"J061||Physics (4 Years, Bachelor of Science)",J061-OTHER-7
+"J061||Statistics and Data Science (4 Years, Bachelor of Science)",J061-OTHER-8
+"J062||Biotechnology and Biochemical Engineering (4 Years, Bachelor of Technology)",J062-BT
+"J062||Civil Engineering (4 Years, Bachelor of Technology)",J062-CE
+"J062||Chemical Engineering (4 Years, Bachelor of Technology)",J062-CHE
+"J062||Computer Science and Engineering (4 Years, Bachelor of Technology)",J062-CSE
+"J062||Electronics and Electrical Communication Engineering (4 Years, Bachelor of Technology)",J062-ECE
+"J062||Electrical Engineering (4 Years, Bachelor of Technology)",J062-EE
+"J062||Mechanical Engineering (4 Years, Bachelor of Technology)",J062-ME
+"J062||Mathematics and Computing (4 Years, Bachelor of Science)",J062-MNC
+"J062||Aerospace Engineering (4 Years, Bachelor of Technology)",J062-OTHER
+"J062||Industrial and Systems Engineering (4 Years, Bachelor of Technology)",J062-OTHER-10
+"J062||Instrumentation Engineering (4 Years, Bachelor of Technology)",J062-OTHER-11
+"J062||Manufacturing Science and Engineering (4 Years, Bachelor of Technology)",J062-OTHER-12
+"J062||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J062-OTHER-13
+"J062||Mining Engineering (4 Years, Bachelor of Technology)",J062-OTHER-14
+"J062||Ocean Engineering and Naval Architecture (4 Years, Bachelor of Technology)",J062-OTHER-15
+"J062||Physics (4 Years, Bachelor of Science)",J062-OTHER-16
+"J062||Agricultural and Food Engineering (4 Years, Bachelor of Technology)",J062-OTHER-2
+"J062||Applied Geology (4 Years, Bachelor of Science)",J062-OTHER-3
+"J062||Architecture (5 Years, Bachelor of Architecture)",J062-OTHER-4
+"J062||Artificial Intelligence (4 Years, Bachelor of Technology)",J062-OTHER-5
+"J062||Biomedical Engineering (4 Years, Bachelor of Technology)",J062-OTHER-6
+"J062||Chemistry (4 Years, Bachelor of Science)",J062-OTHER-7
+"J062||Economics (4 Years, Bachelor of Science)",J062-OTHER-8
+"J062||Exploration Geophysics (4 Years, Bachelor of Science)",J062-OTHER-9
+"J063||Civil Engineering (4 Years, Bachelor of Technology)",J063-CE
+"J063||Chemical Engineering (4 Years, Bachelor of Technology)",J063-CHE
+"J063||Computer Science and Engineering (4 Years, Bachelor of Technology)",J063-CSE
+"J063||Artificial Intelligence and Data Analytics (4 Years, Bachelor of Technology)",J063-DSAI
+"J063||Electrical Engineering (4 Years, Bachelor of Technology)",J063-EE
+"J063||Engineering Physics (4 Years, Bachelor of Technology)",J063-EP
+"J063||Mechanical Engineering (4 Years, Bachelor of Technology)",J063-ME
+"J063||Aerospace Engineering (4 Years, Bachelor of Technology)",J063-OTHER
+"J063||Naval Architecture and Ocean Engineering (4 Years, Bachelor of Technology)",J063-OTHER-10
+"J063||Physics (4 Years, Bachelor of Science)",J063-OTHER-11
+"J063||Aerospace Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J063-OTHER-2
+"J063||BS in Mathematics (4 Years, Bachelor of Science)",J063-OTHER-3
+"J063||Biological Engineering (4 Years, Bachelor of Technology)",J063-OTHER-4
+"J063||Biological Science (4 Years, Bachelor of Science)",J063-OTHER-5
+"J063||Computational Engineering and Mechanics (4 Years, Bachelor of Technology)",J063-OTHER-6
+"J063||Engineering Design (5 Years, Bachelor and Master of Technology (Dual Degree))",J063-OTHER-7
+"J063||Instrumentation and Biomedical Engineering (4 Years, Bachelor of Technology)",J063-OTHER-8
+"J063||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J063-OTHER-9
+"J064||Bio Engineering (4 Years, Bachelor of Technology)",J064-BT
+"J064||Civil Engineering (4 Years, Bachelor of Technology)",J064-CE
+"J064||Computer Science and Engineering (4 Years, Bachelor of Technology)",J064-CSE
+"J064||Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J064-DSAI
+"J064||Electrical Engineering (4 Years, Bachelor of Technology)",J064-EE
+"J064||Engineering Physics (4 Years, Bachelor of Technology)",J064-EP
+"J064||Mechanical Engineering (4 Years, Bachelor of Technology)",J064-ME
+"J064||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J064-MNC
+"J064||Agricultural Engineering with Data Analytics (4 Years, Bachelor of Technology)",J064-OTHER
+"J064||B.Tech in General Engineering (4 Years, Bachelor of Technology)",J064-OTHER-2
+"J064||B.Tech in Materials Science and Engineering (4 Years, Bachelor of Technology)",J064-OTHER-3
+"J064||B.Tech in Microelectronics & VLSI (4 Years, Bachelor of Technology)",J064-OTHER-4
+"J064||BS in Chemical Sciences (4 Years, Bachelor of Science)",J064-OTHER-5
+"J064||Chemical Engineering with Data Analytics (4 Years, Bachelor of Technology)",J064-OTHER-6
+"J064||Quantum Science and Engineering (4 Years, Bachelor of Technology)",J064-OTHER-7
+"J065||Civil Engineering (4 Years, Bachelor of Technology)",J065-CE
+"J065||Computer Science and Engineering (4 Years, Bachelor of Technology)",J065-CSE
+"J065||Electrical Engineering (4 Years, Bachelor of Technology)",J065-EE
+"J065||Mechanical Engineering (4 Years, Bachelor of Technology)",J065-ME
+"J065||Data Science and Engineering (4 Years, Bachelor of Technology)",J065-OTHER
+"J065||Materials Engineering (4 Years, Bachelor of Technology)",J065-OTHER-2
+"J066||Civil Engineering (4 Years, Bachelor of Technology)",J066-CE
+"J066||Chemical Engineering (4 Years, Bachelor of Technology)",J066-CHE
+"J066||Computer Science and Engineering (4 Years, Bachelor of Technology)",J066-CSE
+"J066||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J066-DSAI
+"J066||B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",J066-ECE
+"J066||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J066-ECE-2
+"J066||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J066-ECE-3
+"J066||Engineering Physics (4 Years, Bachelor of Technology)",J066-EP
+"J066||Mechanical Engineering (4 Years, Bachelor of Technology)",J066-ME
+"J066||B. Tech. (Mathematics & Computing) M. Tech. in (Mathematics & Computing) (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-MNC
+"J066||Mathematics and Computing (4 Years, Bachelor of Technology)",J066-MNC-2
+"J066||B. Tech in CE. - M. Tech. in Geotechnical Engineering (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-OTHER
+"J066||B.Tech (Civil Engineering) - MBA (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-10
+"J066||B.Tech (Computer Science and Engineering) - MBA in Digital Business Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-11
+"J066||B.Tech (Electrical and Electronics Engineering) - MBA (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-12
+"J066||B.Tech (Electronics and Communication Engineering) - MBA in Hospital and Healthcare Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-13
+"J066||B.Tech (Engineering Physics) - MBA (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-14
+"J066||B.Tech (Mathematics and Computing) - MBA in Digital Business Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-15
+"J066||B.Tech (Mechanical Engineering) - MBA (IIM Mumbai) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-16
+"J066||B.Tech (Metallurgical and Materials Engineering) - MBA (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-17
+"J066||BS in Economics with MBA (IIM Bodh Gaya) (5 Years, Bachelor of Science and MBA (Dual Degree))",J066-OTHER-18
+"J066||Chemical Science and Technology (4 Years, Bachelor of Technology)",J066-OTHER-19
+"J066||B. Tech in CE. - M. Tech. in Structural Engineering (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-OTHER-2
+"J066||Economics (4 Years, Bachelor of Science)",J066-OTHER-20
+"J066||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J066-OTHER-21
+"J066||B. Tech. (CSE) and M.Tech in CSE (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-OTHER-3
+"J066||B. Tech. (ECE) -M. Tech. in VLSI (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-OTHER-4
+"J066||B. Tech. (EEE)-M. Tech. in (Power &. Control) (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-OTHER-5
+"J066||B. Tech. (ME) - M. Tech. in Mechatronics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J066-OTHER-6
+"J066||B.Tech (Artificial Intelligence and Data Science) - MBA in Digital Business Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-7
+"J066||B.Tech (Chemical Engineering) - MBA in Hospital and Health Care Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-8
+"J066||B.Tech (Chemical Science and Technology) - MBA in Hospital and Health Care Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",J066-OTHER-9
+"J067||Biosciences and Bioengineering (4 Years, Bachelor of Technology)",J067-BT
+"J067||Civil Engineering (4 Years, Bachelor of Technology)",J067-CE
+"J067||Chemical Engineering (4 Years, Bachelor of Technology)",J067-CHE
+"J067||Computer Science and Engineering (4 Years, Bachelor of Technology)",J067-CSE
+"J067||Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J067-DSAI
+"J067||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J067-ECE
+"J067||Electrical Engineering (4 Years, Bachelor of Technology)",J067-EE
+"J067||Engineering Physics (4 Years, Bachelor of Technology)",J067-EP
+"J067||Mechanical Engineering (4 Years, Bachelor of Technology)",J067-ME
+"J067||Mathematics & Computing (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J067-MNC
+"J067||Architecture (5 Years, Bachelor of Architecture)",J067-OTHER
+"J067||Chemical Sciences (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J067-OTHER-2
+"J067||Economics (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J067-OTHER-3
+"J067||Energy Engineering (4 Years, Bachelor of Technology)",J067-OTHER-4
+"J067||Geological Technology (5 Years, Integrated Master of Technology)",J067-OTHER-5
+"J067||Geophysical Technology (5 Years, Integrated Master of Technology)",J067-OTHER-6
+"J067||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J067-OTHER-7
+"J067||Physics (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J067-OTHER-8
+"J067||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J067-OTHER-9
+"J068||Civil Engineering (4 Years, Bachelor of Technology)",J068-CE
+"J068||Chemical Engineering (4 Years, Bachelor of Technology)",J068-CHE
+"J068||Computer Science and Engineering (4 Years, Bachelor of Technology)",J068-CSE
+"J068||Artificial Intelligence and Data Engineering (4 Years, Bachelor of Technology)",J068-DSAI
+"J068||Electrical Engineering (4 Years, Bachelor of Technology)",J068-EE
+"J068||Engineering Physics (4 Years, Bachelor of Technology)",J068-EP
+"J068||Mechanical Engineering (4 Years, Bachelor of Technology)",J068-ME
+"J068||Mathematics and Computing (4 Years, Bachelor of Technology)",J068-MNC
+"J068||Digital Agriculture (4 Years, Bachelor of Technology)",J068-OTHER
+"J068||Electrical Engineering (Integrated Circuit Design and Technology) (4 Years, Bachelor of Technology)",J068-OTHER-2
+"J068||Engineering Science (4 Years, Bachelor of Technology)",J068-OTHER-3
+"J068||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J068-OTHER-4
+"J069||Civil Engineering (4 Years, Bachelor of Technology)",J069-CE
+"J069||Chemical Engineering (4 Years, Bachelor of Technology)",J069-CHE
+"J069||Computer Science and Engineering (4 Years, Bachelor of Technology)",J069-CSE
+"J069||Electrical Engineering (4 Years, Bachelor of Technology)",J069-EE
+"J069||Engineering Physics (4 Years, Bachelor of Technology)",J069-EP
+"J069||Mechanical Engineering (4 Years, Bachelor of Technology)",J069-ME
+"J070||Computer Science and Engineering (4 Years, Bachelor of Technology)",J070-CSE
+"J070||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J070-DSAI
+"J070||Mathematics and Computing (4 Years, Bachelor of Technology)",J070-MNC
+"J071||Chemical Engineering (5 Years, Integrated Masters in Technology)",J071-CHE
+"J072||Computer Science and Engineering (4 Years, Bachelor of Technology)",J072-CSE
+"J072||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J072-ECE
+"J072||Aeronautical Engineering (4 Years, Bachelor of Technology)",J072-OTHER
+"J072||Dairy Engineering (4 Years, Bachelor of Technology)",J072-OTHER-2
+"J072||Fashion and Apparel Engineering (4 Years, Bachelor of Technology)",J072-OTHER-3
+"J072||Food Engineering and Technology (4 Years, Bachelor of Technology)",J072-OTHER-4
+"J073||Civil Engineering (4 Years, Bachelor of Technology)",J073-CE
+"J073||Electrical Engineering (4 Years, Bachelor of Technology)",J073-EE
+"J073||Mechanical Engineering (4 Years, Bachelor of Technology)",J073-ME
+"J073||Computer Engineering (4 Years, Bachelor of Technology)",J073-OTHER
+"J074||Computer Science and Engineering (4 Years, Bachelor of Technology)",J074-CSE
+"J074||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J074-ECE
+"J074||Electronics and Telecommunication Engineering (4 Years, Bachelor of Technology)",J074-OTHER
+"J074||Information Technology (4 Years, Bachelor of Technology)",J074-OTHER-2
+"J075||Computer Science and Engineering (4 Years, Bachelor of Technology)",J075-CSE
+"J075||Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",J075-DSAI
+"J075||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J075-ECE
+"J076||Electrical Engineering (4 Years, Bachelor of Technology)",J076-EE
+"J076||Architecture (5 Years, Bachelor of Architecture)",J076-OTHER
+"J077||Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",J077-CSE
+"J077||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J077-ECE
+"J078||Computer Science and Engineering (4 Years, Bachelor of Technology)",J078-CSE
+"J078||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J078-ECE
+"J079||Civil Engineering (4 Years, Bachelor of Technology)",J079-CE
+"J079||Chemical Engineering (4 Years, Bachelor of Technology)",J079-CHE
+"J079||Computer Science and Engineering (4 Years, Bachelor of Technology)",J079-CSE
+"J079||Artificial Intelligence and Data Engineering (4 Years, Bachelor of Technology)",J079-DSAI
+"J079||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J079-ECE
+"J079||Electrical Engineering (4 Years, Bachelor of Technology)",J079-EE
+"J079||Engineering Physics (4 Years, Bachelor of Technology)",J079-EP
+"J079||Mechanical Engineering (4 Years, Bachelor of Technology)",J079-ME
+"J079||Mathematics and Computing (4 Years, Bachelor of Technology)",J079-MNC
+"J079||Architecture (5 Years, Bachelor of Architecture)",J079-OTHER
+"J079||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J079-OTHER-2
+"J080||Civil Engineering (4 Years, Bachelor of Technology)",J080-CE
+"J080||Chemical Engineering (4 Years, Bachelor of Technology)",J080-CHE
+"J080||Computer Science and Engineering (4 Years, Bachelor of Technology)",J080-CSE
+"J080||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J080-ECE
+"J080||Electrical Engineering (4 Years, Bachelor of Technology)",J080-EE
+"J080||Electrical Engineering with E Mobility (4 Years, Bachelor of Technology)",J080-EE-2
+"J080||Mechanical Engineering (4 Years, Bachelor of Technology)",J080-ME
+"J080||Architecture (5 Years, Bachelor of Architecture)",J080-OTHER
+"J080||B. Tech. and M. Tech. in Engineering and Computational Mechanics (Dual Degree) (5 Years, Bachelor and Master of Technology (Dual Degree))",J080-OTHER-2
+"J080||Energy and Electrical Vehicle Engineering (4 Years, Bachelor of Technology)",J080-OTHER-3
+"J080||Materials and Metallurgical Engineering (4 Years, Bachelor of Technology)",J080-OTHER-4
+"J080||Mathematics and Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",J080-OTHER-5
+"J080||Planning (4 Years, Bachelor of Planning)",J080-OTHER-6
+"J081||Civil Engineering (4 Years, Bachelor of Technology)",J081-CE
+"J081||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J081-ECE
+"J081||Electrical Engineering (4 Years, Bachelor of Technology)",J081-EE
+"J081||Architecture (5 Years, Bachelor of Architecture)",J081-OTHER
+"J081||Computer Engineering (4 Years, Bachelor of Technology)",J081-OTHER-2
+"J081||Information Technology (4 Years, Bachelor of Technology)",J081-OTHER-3
+"J082||Civil Engineering (4 Years, Bachelor of Technology)",J082-CE
+"J082||Chemical Engineering (4 Years, Bachelor of Technology)",J082-CHE
+"J082||Computer Science and Engineering (4 Years, Bachelor of Technology)",J082-CSE
+"J082||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J082-ECE
+"J082||Electrical Engineering (4 Years, Bachelor of Technology)",J082-EE
+"J082||Mechanical Engineering (4 Years, Bachelor of Technology)",J082-ME
+"J082||Mathematics and Computing (4 Years, Bachelor of Technology)",J082-MNC
+"J082||Bio Technology (4 Years, Bachelor of Technology)",J082-OTHER
+"J082||Engineering and Computational Mechanics (4 Years, Bachelor of Technology)",J082-OTHER-2
+"J082||Materials Engineering (4 Years, Bachelor of Technology)",J082-OTHER-3
+"J083||Computer Science and Engineering (4 Years, Bachelor of Technology)",J083-CSE
+"J083||Mechanical Engineering (4 Years, Bachelor of Technology)",J083-ME
+"J083||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J083-OTHER
+"J083||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J083-OTHER-2
+"J084||B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",J084-OTHER
+"J085||Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",J085-CSE
+"J085||Internet of Things (IoT) (4 Years, Bachelor of Technology)",J085-OTHER
+"J086||Computer Science and Engineering (Internet of Things, Cyber Security including Block Chain Technology ) (4 Years, Bachelor of Technology)",J086-CSE
+"J087||Computer Science and Engineering (4 Years, Bachelor of Technology)",J087-CSE
+"J087||Electronic Engineering (4 Years, Bachelor of Technology)",J087-OTHER
+"J088||B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",J088-OTHER
+"J089||Computer Science and Engineering with minor in AI and ML (4 Years, Bachelor of Technology)",J089-CSE
+"J089||B. Tech in Electronics and Communication Engineering with minor in Wearable Electronics (4 Years, Bachelor of Technology)",J089-ECE
+"J090||B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",J090-OTHER
+"J091||B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",J091-OTHER
+"J092||Computer Science and Engineering (4 Years, Bachelor of Technology)",J092-CSE
+"J093||Electronics and Communication Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",J093-ECE
+"J093||B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",J093-OTHER
+"J094||B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",J094-OTHER
+"J095||Food Technology and Management (4 Years, Bachelor of Technology)",J095-OTHER
+"J096||Food Technology (4 Years, Bachelor of Technology)",J096-OTHER
+"J097||Civil Engineering (4 Years, Bachelor of Technology)",J097-CE
+"J097||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J097-ECE
+"J097||Electrical Engineering (4 Years, Bachelor of Technology)",J097-EE
+"J097||Mechanical Engineering (4 Years, Bachelor of Technology)",J097-ME
+"J097||Artificial Intelligence and Machine Learning (4 Years, Bachelor of Technology)",J097-OTHER
+"J097||Digital Manufacturing and IoT (4 Years, Bachelor of Technology)",J097-OTHER-2
+"J097||ROBOTICS & AUTOMATION (4 Years, Bachelor of Technology)",J097-OTHER-3
+"J098||Biotechnology and Biochemical Engineering (4 Years, Bachelor of Technology)",J098-BT
+"J098||Civil Engineering (4 Years, Bachelor of Technology)",J098-CE
+"J098||Chemical Engineering (4 Years, Bachelor of Technology)",J098-CHE
+"J098||Computer Science and Engineering (4 Years, Bachelor of Technology)",J098-CSE
+"J098||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J098-ECE
+"J098||Electrical Engineering (4 Years, Bachelor of Technology)",J098-EE
+"J098||Engineering Physics (5 Years, Bachelor and Master of Technology (Dual Degree))",J098-EP
+"J098||Mechanical Engineering (4 Years, Bachelor of Technology)",J098-ME
+"J098||Mathematics & Computing (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J098-MNC
+"J098||Chemistry (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J098-OTHER
+"J098||Computational Mathematics (5 Years, Bachelor and Master of Technology (Dual Degree))",J098-OTHER-2
+"J098||Electronics and Instrumentation Engineering (4 Years, Bachelor of Technology)",J098-OTHER-3
+"J098||Physics (5 Years, Bachelor of Science and Master of Science (Dual Degree))",J098-OTHER-4
+"J098||Production Engineering (4 Years, Bachelor of Technology)",J098-OTHER-5
+"J099||Biosciences and Bioengineering (4 Years, Bachelor of Technology)",J099-BT
+"J099||Civil Engineering (4 Years, Bachelor of Technology)",J099-CE
+"J099||Computer Science and Engineering (4 Years, Bachelor of Technology)",J099-CSE
+"J099||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J099-ECE
+"J099||Electrical Engineering (4 Years, Bachelor of Technology)",J099-EE
+"J099||Mechanical Engineering (4 Years, Bachelor of Technology)",J099-ME
+"J100||Civil Engineering (4 Years, Bachelor of Technology)",J100-CE
+"J100||Chemical Engineering (4 Years, Bachelor of Technology)",J100-CHE
+"J100||Computer Science and Engineering (4 Years, Bachelor of Technology)",J100-CSE
+"J100||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J100-ECE
+"J100||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J100-ECE-2
+"J100||Engineering Physics (4 Years, Bachelor of Technology)",J100-EP
+"J100||Mechanical Engineering (4 Years, Bachelor of Technology)",J100-ME
+"J100||B. Tech. (Mathematics & Computing) M. Tech. in (Mathematics & Computing) (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",J100-MNC
+"J100||Architecture (5 Years, Bachelor of Architecture)",J100-OTHER
+"J100||Bio Technology (4 Years, Bachelor of Technology)",J100-OTHER-2
+"J100||Energy Engineering (4 Years, Bachelor of Technology)",J100-OTHER-3
+"J100||Materials Science and Engineering (4 Years, Bachelor of Technology)",J100-OTHER-4
+"J100||Production Engineering (4 Years, Bachelor of Technology)",J100-OTHER-5
+"J101||Civil Engineering (4 Years, Bachelor of Technology)",J101-CE
+"J101||Computer Science and Engineering (4 Years, Bachelor of Technology)",J101-CSE
+"J101||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J101-DSAI
+"J101||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J101-ECE
+"J101||Electrical Engineering (4 Years, Bachelor of Technology)",J101-EE
+"J101||Mechanical Engineering (4 Years, Bachelor of Technology)",J101-ME
+"J101||Aerospace Engineering (4 Years, Bachelor of Technology)",J101-OTHER
+"J101||VLSI Design and Technology (4 Years, Bachelor of Technology)",J101-OTHER-2
+"J102||Biotechnology (5 Years, Bachelor and Master of Technology (Dual Degree))",J102-BT
+"J102||Civil Engineering (4 Years, Bachelor of Technology)",J102-CE
+"J102||Chemical Engineering (4 Years, Bachelor of Technology)",J102-CHE
+"J102||Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J102-CHE-2
+"J102||Computer Science and Engineering (4 Years, Bachelor of Technology)",J102-CSE
+"J102||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J102-ECE
+"J102||Electrical Engineering (4 Years, Bachelor of Technology)",J102-EE
+"J102||Mechanical Engineering (4 Years, Bachelor of Technology)",J102-ME
+"J102||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J102-MNC
+"J102||Bio Technology (4 Years, Bachelor of Technology)",J102-OTHER
+"J102||Chemistry (5 Years, Integrated Master of Science)",J102-OTHER-2
+"J102||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J102-OTHER-3
+"J103||Civil Engineering (4 Years, Bachelor of Technology)",J103-CE
+"J103||Computer Science and Engineering (4 Years, Bachelor of Technology)",J103-CSE
+"J103||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J103-ECE
+"J103||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J103-ECE-2
+"J103||Mechanical Engineering (4 Years, Bachelor of Technology)",J103-ME
+"J104||Civil Engineering (4 Years, Bachelor of Technology)",J104-CE
+"J104||Chemical Engineering (4 Years, Bachelor of Technology)",J104-CHE
+"J104||Computer Science and Engineering (4 Years, Bachelor of Technology)",J104-CSE
+"J104||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J104-CSE-2
+"J104||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J104-ECE
+"J104||Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J104-ECE-2
+"J104||Electrical Engineering (4 Years, Bachelor of Technology)",J104-EE
+"J104||Engineering Physics (4 Years, Bachelor of Technology)",J104-EP
+"J104||Mechanical Engineering (4 Years, Bachelor of Technology)",J104-ME
+"J104||Mathematics and Computing (4 Years, Bachelor of Technology)",J104-MNC
+"J104||Architecture (5 Years, Bachelor of Architecture)",J104-OTHER
+"J104||Materials Science and Engineering (4 Years, Bachelor of Technology)",J104-OTHER-2
+"J105||Civil Engineering (4 Years, Bachelor of Technology)",J105-CE
+"J105||Chemical Engineering (4 Years, Bachelor of Technology)",J105-CHE
+"J105||Computer Science and Engineering (4 Years, Bachelor of Technology)",J105-CSE
+"J105||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J105-ECE
+"J105||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J105-ECE-2
+"J105||Mechanical Engineering (4 Years, Bachelor of Technology)",J105-ME
+"J105||Artificial Intelligence (4 Years, Bachelor of Technology)",J105-OTHER
+"J105||Computational and Data Science (4 Years, Bachelor of Technology)",J105-OTHER-2
+"J105||Information Technology (4 Years, Bachelor of Technology)",J105-OTHER-3
+"J105||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J105-OTHER-4
+"J105||Mining Engineering (4 Years, Bachelor of Technology)",J105-OTHER-5
+"J106||Civil Engineering (4 Years, Bachelor of Technology)",J106-CE
+"J106||Computer Science and Engineering (4 Years, Bachelor of Technology)",J106-CSE
+"J106||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J106-ECE
+"J106||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J106-ECE-2
+"J106||Mechanical Engineering (4 Years, Bachelor of Technology)",J106-ME
+"J107||Civil Engineering (4 Years, Bachelor of Technology)",J107-CE
+"J107||Computer Science and Engineering (4 Years, Bachelor of Technology)",J107-CSE
+"J107||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J107-ECE
+"J107||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J107-ECE-2
+"J107||Mechanical Engineering (4 Years, Bachelor of Technology)",J107-ME
+"J107||Electronics and Instrumentation Engineering (4 Years, Bachelor of Technology)",J107-OTHER
+"J108||Civil Engineering (4 Years, Bachelor of Technology)",J108-CE
+"J108||Civil Engineering with Specialization in Construction Technology and Management (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-CE-2
+"J108||Computer Science and Engineering (4 Years, Bachelor of Technology)",J108-CSE
+"J108||Computer Science and Engineering with Specialization in Cyber Security (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-CSE-2
+"J108||Computer Science and Engineering with Specialization in Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-CSE-3
+"J108||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J108-DSAI
+"J108||Electronics Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",J108-ECE
+"J108||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J108-ECE-2
+"J108||Electronics and Communication Engineering with Specialization in Microelectronics and VLSI System Design (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-ECE-3
+"J108||Electrical Engineering (4 Years, Bachelor of Technology)",J108-EE
+"J108||Electrical Engineering with Specialization In Power System Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-EE-2
+"J108||Mechanical Engineering (4 Years, Bachelor of Technology)",J108-ME
+"J108||Mechanical Engineering with Specialization in Manufacturing and Industrial Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-ME-2
+"J108||Mathematics and Computing Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-MNC
+"J108||Architecture (5 Years, Bachelor of Architecture)",J108-OTHER
+"J108||Chemical Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-OTHER-2
+"J108||Material Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J108-OTHER-3
+"J108||Mechatronics and Automation Engineering (4 Years, Bachelor of Technology)",J108-OTHER-4
+"J109||Civil Engineering (4 Years, Bachelor of Technology)",J109-CE
+"J109||Computer Science and Engineering (4 Years, Bachelor of Technology)",J109-CSE
+"J109||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J109-ECE
+"J109||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J109-ECE-2
+"J109||Mechanical Engineering (4 Years, Bachelor of Technology)",J109-ME
+"J110||Civil Engineering (4 Years, Bachelor of Technology)",J110-CE
+"J110||Chemical Engineering (4 Years, Bachelor of Technology)",J110-CHE
+"J110||Computer Science and Engineering (4 Years, Bachelor of Technology)",J110-CSE
+"J110||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J110-ECE
+"J110||Electrical Engineering (4 Years, Bachelor of Technology)",J110-EE
+"J110||Mechanical Engineering (4 Years, Bachelor of Technology)",J110-ME
+"J110||Architecture (5 Years, Bachelor of Architecture)",J110-OTHER
+"J110||Bio Medical Engineering (4 Years, Bachelor of Technology)",J110-OTHER-2
+"J110||Bio Technology (4 Years, Bachelor of Technology)",J110-OTHER-3
+"J110||Information Technology (4 Years, Bachelor of Technology)",J110-OTHER-4
+"J110||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J110-OTHER-5
+"J110||Mining Engineering (4 Years, Bachelor of Technology)",J110-OTHER-6
+"J111||Civil Engineering (4 Years, Bachelor of Technology)",J111-CE
+"J111||Computer Science and Engineering (4 Years, Bachelor of Technology)",J111-CSE
+"J111||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J111-ECE
+"J111||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J111-ECE-2
+"J111||Mechanical Engineering (4 Years, Bachelor of Technology)",J111-ME
+"J111||Artificial Intelligence and Machine Learning (4 Years, Bachelor of Technology)",J111-OTHER
+"J112||Civil Engineering (4 Years, Bachelor of Technology)",J112-CE
+"J112||Chemical Engineering (4 Years, Bachelor of Technology)",J112-CHE
+"J112||Computer Science and Engineering (4 Years, Bachelor of Technology)",J112-CSE
+"J112||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J112-ECE
+"J112||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J112-ECE-2
+"J112||Mechanical Engineering (4 Years, Bachelor of Technology)",J112-ME
+"J112||Bio Technology (4 Years, Bachelor of Technology)",J112-OTHER
+"J112||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J112-OTHER-2
+"J113||Civil Engineering (4 Years, Bachelor of Technology)",J113-CE
+"J113||Computer Science and Engineering (4 Years, Bachelor of Technology)",J113-CSE
+"J113||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J113-ECE
+"J113||Electrical Engineering (4 Years, Bachelor of Technology)",J113-EE
+"J113||Mechanical Engineering (4 Years, Bachelor of Technology)",J113-ME
+"J113||Engineering and Computational Mechanics (4 Years, Bachelor of Technology)",J113-OTHER
+"J113||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J113-OTHER-2
+"J113||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J113-OTHER-3
+"J114||Civil Engineering (4 Years, Bachelor of Technology)",J114-CE
+"J114||Civil Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J114-CE-2
+"J114||Computer Science and Engineering (4 Years, Bachelor of Technology)",J114-CSE
+"J114||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J114-CSE-2
+"J114||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J114-DSAI
+"J114||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J114-ECE
+"J114||Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J114-ECE-2
+"J114||Electrical Engineering (4 Years, Bachelor of Technology)",J114-EE
+"J114||Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J114-EE-2
+"J114||Mechanical Engineering (4 Years, Bachelor of Technology)",J114-ME
+"J114||Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J114-ME-2
+"J114||Mathematics and Computing (4 Years, Bachelor of Technology)",J114-MNC
+"J114||Architecture (5 Years, Bachelor of Architecture)",J114-OTHER
+"J114||Artificial Intelligence and Machine Learning (4 Years, Bachelor of Technology)",J114-OTHER-2
+"J114||Industrial Internet of Things (4 Years, Bachelor of Technology)",J114-OTHER-3
+"J114||Information Technology (4 Years, Bachelor of Technology)",J114-OTHER-4
+"J114||Microelectronics & VLSI Engineering (4 Years, Bachelor of Technology)",J114-OTHER-5
+"J114||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J114-OTHER-6
+"J114||ROBOTICS & AUTOMATION (4 Years, Bachelor of Technology)",J114-OTHER-7
+"J114||SUSTAINABLE ENERGY TECHNOLOGIES (4 Years, Bachelor of Technology)",J114-OTHER-8
+"J115||Civil Engineering (4 Years, Bachelor of Technology)",J115-CE
+"J115||Civil Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J115-CE-2
+"J115||Computer Science and Engineering (4 Years, Bachelor of Technology)",J115-CSE
+"J115||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J115-CSE-2
+"J115||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J115-ECE
+"J115||Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J115-ECE-2
+"J115||Electrical Engineering (4 Years, Bachelor of Technology)",J115-EE
+"J115||Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J115-EE-2
+"J115||Mechanical Engineering (4 Years, Bachelor of Technology)",J115-ME
+"J115||Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J115-ME-2
+"J116||Civil Engineering (4 Years, Bachelor of Technology)",J116-CE
+"J116||Computer Science and Engineering (4 Years, Bachelor of Technology)",J116-CSE
+"J116||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J116-ECE
+"J116||Electrical Engineering (4 Years, Bachelor of Technology)",J116-EE
+"J116||Mechanical Engineering (4 Years, Bachelor of Technology)",J116-ME
+"J116||Mathematics and Computing (4 Years, Bachelor of Technology)",J116-MNC
+"J116||Chemical Science and Technology (4 Years, Bachelor of Technology)",J116-OTHER
+"J117||Civil Engineering (4 Years, Bachelor of Technology)",J117-CE
+"J117||Chemical Engineering (4 Years, Bachelor of Technology)",J117-CHE
+"J117||Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J117-CHE-2
+"J117||Computer Science and Engineering (4 Years, Bachelor of Technology)",J117-CSE
+"J117||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J117-ECE
+"J117||Electrical Engineering (4 Years, Bachelor of Technology)",J117-EE
+"J117||Engineering Physics (4 Years, Bachelor of Technology)",J117-EP
+"J117||Mechanical Engineering (4 Years, Bachelor of Technology)",J117-ME
+"J117||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J117-MNC
+"J117||Architecture (5 Years, Bachelor of Architecture)",J117-OTHER
+"J117||Industrial Design (4 Years, Bachelor of Technology)",J117-OTHER-10
+"J117||Life Science (5 Years, Integrated Master of Science)",J117-OTHER-11
+"J117||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J117-OTHER-12
+"J117||Metallurgical and Materials Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J117-OTHER-13
+"J117||Mining Engineering (4 Years, Bachelor of Technology)",J117-OTHER-14
+"J117||Mining Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J117-OTHER-15
+"J117||Artificial Intelligence (4 Years, Bachelor of Technology)",J117-OTHER-2
+"J117||Bio Medical Engineering (4 Years, Bachelor of Technology)",J117-OTHER-3
+"J117||Bio Technology (4 Years, Bachelor of Technology)",J117-OTHER-4
+"J117||Ceramic Engineering (4 Years, Bachelor of Technology)",J117-OTHER-5
+"J117||Ceramic Engineering and M.Tech Industrial Ceramic (5 Years, Bachelor and Master of Technology (Dual Degree))",J117-OTHER-6
+"J117||Chemistry (5 Years, Integrated Master of Science)",J117-OTHER-7
+"J117||Electronics and Instrumentation Engineering (4 Years, Bachelor of Technology)",J117-OTHER-8
+"J117||Food Process Engineering (4 Years, Bachelor of Technology)",J117-OTHER-9
+"J118||Civil Engineering (4 Years, Bachelor of Technology)",J118-CE
+"J118||Computer Science and Engineering (4 Years, Bachelor of Technology)",J118-CSE
+"J118||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J118-ECE
+"J118||Electrical Engineering (4 Years, Bachelor of Technology)",J118-EE
+"J118||Mechanical Engineering (4 Years, Bachelor of Technology)",J118-ME
+"J118||Electronics and Instrumentation Engineering (4 Years, Bachelor of Technology)",J118-OTHER
+"J119||Civil Engineering (4 Years, Bachelor of Technology)",J119-CE
+"J119||Chemical Engineering (4 Years, Bachelor of Technology)",J119-CHE
+"J119||Computer Science and Engineering (4 Years, Bachelor of Technology)",J119-CSE
+"J119||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J119-ECE
+"J119||Electrical Engineering (4 Years, Bachelor of Technology)",J119-EE
+"J119||Mechanical Engineering (4 Years, Bachelor of Technology)",J119-ME
+"J119||Information Technology (4 Years, Bachelor of Technology)",J119-OTHER
+"J119||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J119-OTHER-2
+"J120||Civil Engineering (4 Years, Bachelor of Technology)",J120-CE
+"J120||Chemical Engineering (4 Years, Bachelor of Technology)",J120-CHE
+"J120||Computer Science and Engineering (4 Years, Bachelor of Technology)",J120-CSE
+"J120||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J120-ECE
+"J120||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J120-ECE-2
+"J120||Mechanical Engineering (4 Years, Bachelor of Technology)",J120-ME
+"J120||Architecture (5 Years, Bachelor of Architecture)",J120-OTHER
+"J120||Instrumentation and Control Engineering (4 Years, Bachelor of Technology)",J120-OTHER-2
+"J120||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J120-OTHER-3
+"J120||Production Engineering (4 Years, Bachelor of Technology)",J120-OTHER-4
+"J121||Civil Engineering (4 Years, Bachelor of Technology)",J121-CE
+"J121||Computer Science and Engineering (4 Years, Bachelor of Technology)",J121-CSE
+"J121||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J121-ECE
+"J121||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J121-ECE-2
+"J121||Mechanical Engineering (4 Years, Bachelor of Technology)",J121-ME
+"J122||Civil Engineering (4 Years, Bachelor of Technology)",J122-CE
+"J122||Chemical Engineering (4 Years, Bachelor of Technology)",J122-CHE
+"J122||Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J122-CHE-2
+"J122||Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",J122-CSE
+"J122||Computer Science and Engineering (4 Years, Bachelor of Technology)",J122-CSE-2
+"J122||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J122-ECE
+"J122||Electrical and Electronics Engineering (Electric Mobility) (4 Years, Bachelor of Technology)",J122-ECE-2
+"J122||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J122-ECE-3
+"J122||Electronics and Communication Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",J122-ECE-4
+"J122||Mechanical Engineering (4 Years, Bachelor of Technology)",J122-ME
+"J122||Mathematics and Computing (4 Years, Bachelor of Technology)",J122-MNC
+"J122||Bio Technology (4 Years, Bachelor of Technology)",J122-OTHER
+"J122||Chemistry (5 Years, Integrated Master of Science)",J122-OTHER-2
+"J122||Mathematics (5 Years, Integrated Master of Science)",J122-OTHER-3
+"J122||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J122-OTHER-4
+"J122||Metallurgical and Materials Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J122-OTHER-5
+"J122||Physics (5 Years, Integrated Master of Science)",J122-OTHER-6
+"J123||Civil Engineering (4 Years, Bachelor of Technology)",J123-CE
+"J123||Computer Science and Engineering (4 Years, Bachelor of Technology)",J123-CSE
+"J123||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J123-ECE
+"J123||Electrical Engineering (4 Years, Bachelor of Technology)",J123-EE
+"J123||Mechanical Engineering (4 Years, Bachelor of Technology)",J123-ME
+"J123||Agricultural Engineering (4 Years, Bachelor of Technology)",J123-OTHER
+"J124||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J124-ECE
+"J124||Biomedical Engineering (4 Years, Bachelor of Technology)",J124-OTHER
+"J124||Energy Engineering (4 Years, Bachelor of Technology)",J124-OTHER-2
+"J124||Information Technology (4 Years, Bachelor of Technology)",J124-OTHER-3
+"J125||Computer Science and Engineering (4 Years, Bachelor of Technology)",J125-CSE
+"J125||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J125-ECE
+"J125||Mechanical Engineering (4 Years, Bachelor of Technology)",J125-ME
+"J125||Smart Manufacturing (4 Years, Bachelor of Technology)",J125-OTHER
+"J126||Civil Engineering (4 Years, Bachelor of Technology)",J126-CE
+"J126||Chemical Engineering (4 Years, Bachelor of Technology)",J126-CHE
+"J126||Computer Science and Engineering (4 Years, Bachelor of Technology)",J126-CSE
+"J126||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J126-DSAI
+"J126||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J126-ECE
+"J126||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J126-ECE-2
+"J126||Mechanical Engineering (4 Years, Bachelor of Technology)",J126-ME
+"J126||Electronics and Instrumentation Engineering (4 Years, Bachelor of Technology)",J126-OTHER
+"J126||Information Technology (4 Years, Bachelor of Technology)",J126-OTHER-2
+"J126||Mechatronics Engineering (4 Years, Bachelor of Technology)",J126-OTHER-3
+"J127||Civil Engineering (4 Years, Bachelor of Technology)",J127-CE
+"J127||Computer Science and Engineering (4 Years, Bachelor of Technology)",J127-CSE
+"J127||Electronics Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",J127-ECE
+"J127||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J127-ECE-2
+"J127||Electrical Engineering (4 Years, Bachelor of Technology)",J127-EE
+"J127||Mechanical Engineering (4 Years, Bachelor of Technology)",J127-ME
+"J127||Mathematics and Computing (4 Years, Bachelor of Technology)",J127-MNC
+"J127||Aerospace Engineering (4 Years, Bachelor of Technology)",J127-OTHER
+"J127||Computer Science Engineering (Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",J127-OTHER-2
+"J127||Computer Science Engineering (Data Science) (4 Years, B. Tech / B. Tech (Hons.))",J127-OTHER-3
+"J127||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J127-OTHER-4
+"J127||Production and Industrial Engineering (4 Years, Bachelor of Technology)",J127-OTHER-5
+"J128||Electronics and Communication Engineering (Avionics) (4 Years, Bachelor of Technology)",J128-ECE
+"J128||Aerospace Engineering (4 Years, Bachelor of Technology)",J128-OTHER
+"J128||Artificial Intelligence & Data Science - Aviation Systems (4 Years, Bachelor of Technology)",J128-OTHER-2
+"J129||Civil Engineering (4 Years, Bachelor of Technology)",J129-CE
+"J129||Chemical Engineering (4 Years, Bachelor of Technology)",J129-CHE
+"J129||Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J129-CHE-2
+"J129||Computer Science and Engineering (4 Years, Bachelor of Technology)",J129-CSE
+"J129||Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J129-CSE-2
+"J129||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J129-DSAI
+"J129||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J129-ECE
+"J129||Electrical Engineering (4 Years, Bachelor of Technology)",J129-EE
+"J129||Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J129-EE-2
+"J129||Mechanical Engineering (4 Years, Bachelor of Technology)",J129-ME
+"J129||Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",J129-ME-2
+"J129||Chemistry (5 Years, Integrated Master of Science)",J129-OTHER
+"J129||Food Technology (4 Years, Bachelor of Technology)",J129-OTHER-2
+"J129||Instrumentation and Control Engineering (4 Years, Bachelor of Technology)",J129-OTHER-3
+"J129||Mathematics (5 Years, Integrated Master of Science)",J129-OTHER-4
+"J129||Physics (5 Years, Integrated Master of Science)",J129-OTHER-5
+"J130||Civil Engineering (4 Years, Bachelor of Technology)",J130-CE
+"J130||Chemical Engineering (4 Years, Bachelor of Technology)",J130-CHE
+"J130||Computer Science and Engineering (4 Years, Bachelor of Technology)",J130-CSE
+"J130||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J130-ECE
+"J130||Electrical Engineering (4 Years, Bachelor of Technology)",J130-EE
+"J130||Engineering Physics (4 Years, Bachelor of Technology)",J130-EP
+"J130||Mechanical Engineering (4 Years, Bachelor of Technology)",J130-ME
+"J130||Mathematics and Computing (4 Years, Bachelor of Technology)",J130-MNC
+"J130||Artificial Intelligence (4 Years, Bachelor of Technology)",J130-OTHER
+"J130||Artificial Intelligence (5 Years, Integrated B. Tech. and M. Tech.)",J130-OTHER-2
+"J130||Chemistry (5 Years, Integrated Bachelor of Science-Master of Science)",J130-OTHER-3
+"J130||Electronics and VLSI Engineering (4 Years, Bachelor of Technology)",J130-OTHER-4
+"J130||Industrial Chemistry (4 Years, Bachelor of Technology)",J130-OTHER-5
+"J130||Mathematics (5 Years, Integrated Bachelor of Science-Master of Science)",J130-OTHER-6
+"J130||Physics (5 Years, Integrated Bachelor of Science-Master of Science)",J130-OTHER-7
+"J131||Civil Engineering (4 Years, Bachelor of Technology)",J131-CE
+"J131||Computer Science and Engineering (4 Years, Bachelor of Technology)",J131-CSE
+"J131||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J131-ECE
+"J131||Electrical Engineering (4 Years, Bachelor of Technology)",J131-EE
+"J131||Mechanical Engineering (4 Years, Bachelor of Technology)",J131-ME
+"J131||B.Tech. (Civil Engineering) - MBA (5 Years, Bachelor of Technology and MBA (Dual Degree))",J131-OTHER
+"J131||B.Tech. (Computer Science and Engineering) - MBA (5 Years, Bachelor of Technology and MBA (Dual Degree))",J131-OTHER-2
+"J131||B.Tech. (Elctrical Engineering) - MBA (5 Years, Bachelor of Technology and MBA (Dual Degree))",J131-OTHER-3
+"J131||B.Tech. (Electronics and Communication Engineering) - MBA (5 Years, Bachelor of Technology and MBA (Dual Degree))",J131-OTHER-4
+"J131||B.Tech. (Food Engineering and Technology) - MBA (5 Years, Bachelor of Technology and MBA (Dual Degree))",J131-OTHER-5
+"J131||B.Tech. (Mechanical Engineering) - MBA (5 Years, Bachelor of Technology and MBA (Dual Degree))",J131-OTHER-6
+"J131||Bachelor of Design (4 Years, Bachelor of Design)",J131-OTHER-7
+"J131||Food Engineering and Technology (4 Years, Bachelor of Technology)",J131-OTHER-8
+"J132||Architecture (5 Years, Bachelor of Architecture)",J132-OTHER
+"J132||Planning (4 Years, Bachelor of Planning)",J132-OTHER-2
+"J133||Architecture (5 Years, Bachelor of Architecture)",J133-OTHER
+"J133||Planning (4 Years, Bachelor of Planning)",J133-OTHER-2
+"J134||Architecture (5 Years, Bachelor of Architecture)",J134-OTHER
+"J134||Planning (4 Years, Bachelor of Planning)",J134-OTHER-2
+"J135||Civil Engineering (4 Years, Bachelor of Technology)",J135-CE
+"J135||Chemical Engineering (4 Years, Bachelor of Technology)",J135-CHE
+"J135||Computer Science and Engineering (4 Years, Bachelor of Technology)",J135-CSE
+"J135||Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",J135-DSAI
+"J135||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J135-ECE
+"J135||Electrical Engineering (4 Years, Bachelor of Technology)",J135-EE
+"J135||Mechanical Engineering (4 Years, Bachelor of Technology)",J135-ME
+"J135||Animation and VFX (4 Years, Bachelor of Technology)",J135-OTHER
+"J135||Industrial and Production Engineering (4 Years, Bachelor of Technology)",J135-OTHER-2
+"J135||Information Technology (4 Years, Bachelor of Technology)",J135-OTHER-3
+"J136||Civil Engineering (4 Years, Bachelor of Technology)",J136-CE
+"J136||Computer Science and Engineering (4 Years, Bachelor of Technology)",J136-CSE
+"J136||Electrical Engineering (4 Years, Bachelor of Technology)",J136-EE
+"J136||Mechanical Engineering (4 Years, Bachelor of Technology)",J136-ME
+"J136||Biomedical Engineering (4 Years, Bachelor of Technology)",J136-OTHER
+"J136||Electronics and Instrumentation Engineering (4 Years, Bachelor of Technology)",J136-OTHER-2
+"J136||Electronics and Telecommunication Engineering (4 Years, Bachelor of Technology)",J136-OTHER-3
+"J136||Industrial and Production Engineering (4 Years, Bachelor of Technology)",J136-OTHER-4
+"J136||Information Technology (4 Years, Bachelor of Technology)",J136-OTHER-5
+"J137||Civil Engineering (4 Years, Bachelor of Technology)",J137-CE
+"J137||Computer Science and Engineering (4 Years, Bachelor of Technology)",J137-CSE
+"J137||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J137-ECE
+"J137||Electrical Engineering (4 Years, Bachelor of Technology)",J137-EE
+"J137||Mechanical Engineering (4 Years, Bachelor of Technology)",J137-ME
+"J137||B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",J137-MNC
+"J137||Architecture (5 Years, Bachelor of Architecture)",J137-OTHER
+"J137||Bachelor of Design (4 Years, Bachelor of Design)",J137-OTHER-2
+"J137||Bio Technology (4 Years, Bachelor of Technology)",J137-OTHER-3
+"J137||Food Technology (4 Years, Bachelor of Technology)",J137-OTHER-4
+"J137||Robotics and AI (4 Years, Bachelor of Technology)",J137-OTHER-5
+J138||,J138-OTHER
+J139||,J139-OTHER
+J140||,J140-OTHER
+"J141||Computer Science and Engineering (5 Years, Integrated Master of Technology)",J141-CSE
+"J141||Materials Engineering (5 Years, Integrated Master of Technology)",J141-OTHER
+"J142||Civil Engineering (4 Years, Bachelor of Technology)",J142-CE
+"J142||Chemical Engineering (4 Years, Bachelor of Technology)",J142-CHE
+"J142||Computer Science and Engineering (4 Years, Bachelor of Technology)",J142-CSE
+"J142||Computer Science and Engineering (Artificial Intelligence and Data Science) (4 Years, Bachelor of Technology)",J142-DSAI
+"J142||Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",J142-ECE
+"J142||Electronics Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",J142-ECE-2
+"J142||Electronics and Communication Engineering (4 Years, Bachelor of Technology)",J142-ECE-3
+"J142||Engineering Physics (4 Years, Bachelor of Technology)",J142-EP
+"J142||Mechanical Engineering (4 Years, Bachelor of Technology)",J142-ME
+"J142||Mathematics and Computing (4 Years, Bachelor of Technology)",J142-MNC
+"J142||Architecture (5 Years, Bachelor of Architecture)",J142-OTHER
+"J142||Chemical Technology (Bioprocess Technology) (4 Years, Bachelor of Technology)",J142-OTHER-2
+"J142||Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",J142-OTHER-3
+"J142||Mining Engineering (4 Years, Bachelor of Technology)",J142-OTHER-4
+J143||,J143-OTHER

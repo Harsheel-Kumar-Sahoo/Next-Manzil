@@ -1,7 +1,0 @@
-student_id,display_name,exam,rank,category,gender_quota,home_state,answers_json,data_status
-S01,Demo Student A,JEE Main,5000,OPEN,GENDER_NEUTRAL,Gujarat,"{""topic_programming"": ""love"", ""topic_math"": ""love"", ""topic_electronics"": ""like"", ""ws_coding"": ""love"", ""Q16"": ""yes""}",SAMPLE
-S02,Demo Student B,JEE Main,32000,OBC-NCL,FEMALE_ONLY,Gujarat,"{""topic_biology"": ""love"", ""topic_organic"": ""love"", ""ws_labs"": ""love"", ""Q18"": ""yes""}",SAMPLE
-S03,Demo Student C,JEE Advanced,900,OPEN,GENDER_NEUTRAL,Delhi,"{""topic_modern_physics"": ""love"", ""topic_math"": ""love"", ""ws_research"": ""love"", ""Q19"": ""yes""}",SAMPLE
-S04,Demo Student D,JEE Main,18000,EWS,GENDER_NEUTRAL,Tamil Nadu,"{""topic_mechanics"": ""love"", ""topic_thermo"": ""like"", ""ws_hardware"": ""love"", ""Q17"": ""yes""}",SAMPLE
-S05,Demo Student E,JEE Main,72000,SC,GENDER_NEUTRAL,Maharashtra,"{""topic_structures"": ""love"", ""ws_fieldwork"": ""like""}",SAMPLE
-S06,Demo Student F (no rank yet),JEE Main,,OPEN,GENDER_NEUTRAL,Karnataka,"{""topic_data"": ""love"", ""topic_programming"": ""like"", ""topic_math"": ""like""}",SAMPLE
