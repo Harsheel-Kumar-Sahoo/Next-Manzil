@@ -1,4 +1,4 @@
-/* Job: brand colour tokens (defined only here), Tailwind layers and base styles. */
+/* Job: brand colour tokens (defined only here), Tailwind layers, base and print styles. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -38,9 +38,15 @@
   }
 }
 
+/* Print: black on white, no menus. Buttons and the menu use Tailwind's print:hidden. */
 @media print {
+  @page { margin: 16mm; }
   body {
-    background: var(--surface);
+    background: #fff;
     color: #000;
   }
+  h1, h2, h3, a { color: #000; text-decoration: none; }
+  /* Remove the page's left space made for the side menu. */
+  div[class*="lg:pl-64"] { padding-left: 0 !important; }
+  .sticky { position: static; }
 }

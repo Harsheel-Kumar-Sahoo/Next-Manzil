@@ -1,18 +1,20 @@
-// Job: pure translation helper. Imports the string files; exports Lang, LANGS, isLang, translate.
-import reasonStrings from './reasons.json';
-import resultStrings from './results.json';
-import screenStrings from './screens.json';
-import appStrings from './strings.json';
-import csvStrings from './ui.generated.json';
-
+// Job: pure translation helper. Loads every JSON file in this folder; exports Lang, LANGS,
+// isLang, translate. To add strings, add a new .json file here.
 export const LANGS = ['en', 'hi', 'gu'] as const;
 export type Lang = (typeof LANGS)[number];
+type Dictionary = Record<string, Partial<Record<Lang, string>>>;
 
-const dictionary: Record<string, Partial<Record<Lang, string>>> = {
-  ...appStrings, ...reasonStrings, ...screenStrings, ...resultStrings, ...csvStrings,
-};
+const files = import.meta.glob('./*.json', { eager: true, import: 'default' }) as Record<string, Dictionary>;
+const CSV_FILE = './ui.generated.json';
 
-// App key -> key in ui_strings.csv, so the CSV wording wins.
+// The CSV file goes last so its wording wins over the app's own strings.
+const dictionary: Dictionary = Object.assign(
+  {},
+  ...Object.entries(files).filter(([path]) => path !== CSV_FILE).map(([, strings]) => strings),
+  files[CSV_FILE],
+);
+
+// App key -> key in ui_strings.csv.
 const ALIASES: Record<string, string> = {
   'app.tagline': 'tagline',
   'lang.label': 'language_label',

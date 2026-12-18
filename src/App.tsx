@@ -2,6 +2,8 @@
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
 import { PAGES } from './config';
+import ComparePage from './pages/ComparePage';
+import ListPage from './pages/ListPage';
 import PlaceholderPage from './pages/PlaceholderPage';
 import ProfilePage from './pages/ProfilePage';
 import QuizPage from './pages/QuizPage';
@@ -11,6 +13,8 @@ const SCREENS: Record<string, JSX.Element> = {
   '/profile': <ProfilePage />,
   '/quiz': <QuizPage />,
   '/results': <ResultsPage />,
+  '/compare': <ComparePage />,
+  '/list': <ListPage />,
 };
 
 export default function App() {
