@@ -2,9 +2,11 @@
 import { Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
 import { PAGES } from './config';
+import ChecklistPage from './pages/ChecklistPage';
 import ComparePage from './pages/ComparePage';
 import ListPage from './pages/ListPage';
 import PlaceholderPage from './pages/PlaceholderPage';
+import PrivacyPage from './pages/PrivacyPage';
 import ProfilePage from './pages/ProfilePage';
 import QuizPage from './pages/QuizPage';
 import ResultsPage from './pages/ResultsPage';
@@ -15,6 +17,8 @@ const SCREENS: Record<string, JSX.Element> = {
   '/results': <ResultsPage />,
   '/compare': <ComparePage />,
   '/list': <ListPage />,
+  '/checklist': <ChecklistPage />,
+  '/privacy': <PrivacyPage />,
 };
 
 export default function App() {

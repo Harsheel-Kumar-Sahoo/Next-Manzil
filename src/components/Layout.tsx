@@ -1,11 +1,12 @@
-// Job: page frame with a sliding left menu, top bar and footer. Imports logos, icons,
-// banner, language button and PAGES; exports Layout.
+// Job: page frame with a sliding left menu, top bar and footer (disclaimer and official
+// portal link). Imports logos, icons, banner, language button and PAGES; exports Layout.
 import { useEffect, useRef, useState } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import logo from '../assets/logo/logo-horizontal.svg';
 import symbol from '../assets/logo/logo-symbol.svg';
 import { HAS_SAMPLE_DATA, PAGES } from '../config';
 import { useI18n } from '../i18n/I18nContext';
+import { PORTAL_URL } from '../lib/links';
 import * as I from './Icons';
 import LanguageSwitch from './LanguageSwitch';
 import SampleBanner from './SampleBanner';
@@ -97,7 +98,12 @@ export default function Layout() {
         <main className="mx-auto w-full max-w-3xl flex-1 p-4">
           <Outlet />
         </main>
-        <footer className="border-t border-line p-4 text-center text-sm text-muted">{t('footer.disclaimer')}</footer>
+        <footer className="border-t border-line p-4 text-center text-sm text-muted">
+          <p>{t('footer.disclaimer')}</p>
+          <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center underline">
+            {t('trust.portal')}<span className="hidden print:inline">&nbsp;(josaa.nic.in)</span>
+          </a>
+        </footer>
       </div>
     </div>
   );
